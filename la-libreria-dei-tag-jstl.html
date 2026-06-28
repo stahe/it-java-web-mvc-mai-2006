@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/it-java-web-mvc-mai-2006/la-libreria-di-tag-jstl.html">
+        <link rel="canonical" href="https://stahe.github.io/it-java-web-mvc-mai-2006/la-libreria-dei-tag-jstl.html">
       
       
-        <link rel="prev" href="applicazione-web-mvc-person---versione-3.html">
+        <link rel="prev" href="applicazione-web-mvc-personne---versione-3.html">
       
       
-        <link rel="next" href="applicazione-web-mvc-person---versione-4.html">
+        <link rel="next" href="applicazione-web-mvc-personne---versione-4.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>8. La libreria di tag JSTL - Nozioni di base sullo sviluppo web MVC in Java: una guida pratica</title>
+        <title>8. La libreria dei tag JSTL - Nozioni di base sullo sviluppo web MVC in Java: una guida pratica</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#8-la-libreria-di-tag-jstl" class="md-skip">
+        <a href="#8-la-libreria-dei-tag-jstl" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              8. La libreria di tag JSTL
+              8. La libreria dei tag JSTL
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="strumenti-utilizzati-in-questo-documento.html" class="md-nav__link">
+      <a href="gli-strumenti-utilizzati-nel-documento.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Strumenti utilizzati in questo documento
+    2. Gli strumenti utilizzati nel documento
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="sviluppo-mvc-model-view-controller.html" class="md-nav__link">
+      <a href="sviluppo-mvc-modello---vista---controller.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Sviluppo MVC (Model–View–Controller)
+    4. Sviluppo MVC (Modello – Vista – Controller)
   
 
     
@@ -411,14 +413,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-1.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Applicazione Web MVC [person] – Versione 1
+    5. Applicazione web MVC [personne] – versione 1
   
 
     
@@ -438,14 +440,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-2.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-2.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Applicazione Web MVC [person] – Versione 2
+    6. Applicazione web MVC [personne] – versione 2
   
 
     
@@ -465,14 +467,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-3.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-3.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Applicazione Web MVC [person] – Versione 3
+    7. Applicazione web MVC [personne] – versione 3
   
 
     
@@ -508,7 +510,7 @@
   <span class="md-ellipsis">
     
   
-    8. La libreria di tag JSTL
+    8. La libreria dei tag JSTL
   
 
     
@@ -519,14 +521,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="la-libreria-di-tag-jstl.html" class="md-nav__link md-nav__link--active">
+      <a href="la-libreria-dei-tag-jstl.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. La libreria di tag JSTL
+    8. La libreria dei tag JSTL
   
 
     
@@ -563,10 +565,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#802-installazione-ed-esplorazione-della-libreria-jstl" class="md-nav__link">
+  <a href="#802-installare-e-scoprire-la-libreria-jstl" class="md-nav__link">
     <span class="md-ellipsis">
       
-        8.0.2. Installazione ed esplorazione della libreria JSTL
+        8.0.2. Installare e scoprire la libreria JSTL
       
     </span>
   </a>
@@ -577,7 +579,7 @@
   <a href="#803-utilizzo-di-jstl-in-unapplicazione-web" class="md-nav__link">
     <span class="md-ellipsis">
       
-        8.0.3. Utilizzo di JSTL in un&#x27;applicazione Web
+        8.0.3. Utilizzo di JSTL in un&#x27;applicazione web
       
     </span>
   </a>
@@ -599,14 +601,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-4.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-4.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    9. Applicazione Web MVC [person] – Versione 4
+    9. Applicazione web MVC [personne] – versione 4
   
 
     
@@ -626,14 +628,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-5.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-5.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Applicazione Web MVC [person] – Versione 5
+    10. Applicazione web MVC [personne] – versione 5
   
 
     
@@ -653,14 +655,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-6.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-6.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Applicazione Web MVC [person] – Versione 6
+    11. Applicazione web MVC [personne] – versione 6
   
 
     
@@ -680,14 +682,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-7.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-7.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Applicazione Web MVC [person] – Versione 7
+    12. Applicazione web MVC [personne] – versione 7
   
 
     
@@ -707,14 +709,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-8.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-8.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Applicazione Web MVC [person] – Versione 8
+    13. Applicazione web MVC [personne] – versione 8
   
 
     
@@ -741,7 +743,7 @@
   <span class="md-ellipsis">
     
   
-    14. Applicazione web MVC in un'architettura a 3 livelli – Esempio 1
+    14. Applicazione web MVC in un’architettura a 3 livelli – Esempio 1
   
 
     
@@ -788,14 +790,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-in-unarchitettura-a-3-livelli---esempio-2.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-in-unarchitettura-a-tre-livelli---esempio-2.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    16. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 2
+    16. Applicazione web MVC in un’architettura a tre livelli – Esempio 2
   
 
     
@@ -822,7 +824,7 @@
   <span class="md-ellipsis">
     
   
-    17. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 3 – DBMS Firebird
+    17. Applicazione web MVC in un’architettura a 3 livelli – Esempio 3 – DBMS Firebird
   
 
     
@@ -842,14 +844,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-in-unarchitettura-a-3-livelli---esempio-4-postgres.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-in-unarchitettura-a-tre-livelli---esempio-4-postgres.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    18. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 4, Postgres
+    18. Applicazione web MVC in un’architettura a tre livelli – Esempio 4, Postgres
   
 
     
@@ -869,14 +871,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-in-unarchitettura-a-3-livelli---esempio-5-mysql.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-in-unarchitettura-a-tre-livelli---esempio-5-mysql.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 5, MySQL
+    19. Applicazione web MVC in un'architettura a tre livelli – Esempio 5, MySQL
   
 
     
@@ -903,7 +905,7 @@
   <span class="md-ellipsis">
     
   
-    20. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 6, SQL Server Express
+    20. Applicazione web MVC in un’architettura a 3 livelli – Esempio 6, SQL Server Express
   
 
     
@@ -957,7 +959,7 @@
   <span class="md-ellipsis">
     
   
-    22. Il codice dell'articolo
+    22. Il codice dell’articolo
   
 
     
@@ -987,23 +989,23 @@
 
 
 
-<h1 id="8-la-libreria-di-tag-jstl">8. <span style="color: #365f91">La libreria di tag JSTL</span></h1>
+<h1 id="8-la-libreria-dei-tag-jstl">8. <span style="color: #365f91">La libreria dei tag JSTL</span></h1>
 <h3 id="801-introduzione">8.0.1. <span style="color: #4f81bd">Introduzione</span></h3>
-<p>Si consideri la vista [erreurs.jsp], che visualizza un elenco di errori:</p>
-<p><img src="images/100000000000019D000000E0A74E030E.png" width="289" height="157" style="width:7.65cm;height:4.149cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000019D000000E0A74E030E.png" /></p>
-<p>Esistono diversi modi per scrivere una pagina di questo tipo. In questo caso, ci interessa solo la parte relativa alla visualizzazione degli errori. Una soluzione consiste nell&#x27;utilizzare il codice Java come è stato fatto:</p>
+<p>Consideriamo la vista [erreurs.jsp] che visualizza un elenco di errori:</p>
+<p><img src="images/100000000000019D000000E0A74E030E.png" width="289" height="157" style="width:7.65cm;height:4.15cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000019D000000E0A74E030E.png" /></p>
+<p>Esistono diversi modi per scrivere una pagina di questo tipo. In questa sede ci interessiamo esclusivamente alla parte relativa alla visualizzazione degli errori. Una prima soluzione consiste nell’utilizzare codice Java, come è stato fatto:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@ </span><span style="color:#3f7f7f">page </span><span style="color:#7f007f">language</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;java&quot; </span><span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;text/html; charset=ISO-8859-1&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2a00ff">    </span><span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;ISO-8859-1&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;!</span><span style="color:#3f7f7f">DOCTYPE </span><span style="color:#000080">HTML </span><span style="color:#808080">PUBLIC </span><span style="color:#000080">&quot;-//W3C//DTD HTML 4.01 Transitional//EN&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@ </span><span style="color:#3f7f7f">page </span><span style="color:#7f007f">import</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;java.util.ArrayList&quot; </span><span style="color:#bf5f3f">%&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;%</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// on récupère les données du modèle</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// si recuperano i dati dal modello</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  ArrayList erreurs=(ArrayList)request.getAttribute(</span><span style="color:#2a00ff">&quot;erreurs&quot;</span><span style="color:#000000">); </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  String lienRetourFormulaire=(String)request.getAttribute(</span><span style="color:#2a00ff">&quot;lienRetourFormulaire&quot;</span><span style="color:#000000">);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">%&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">head</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;</span><span style="color:#000000">Personne</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;</span></span></span>
@@ -1014,7 +1016,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#bf5f3f">&lt;%</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">          </span><span style="font-weight:bold;color:#7f0055">for</span><span style="color:#000000">(</span><span style="font-weight:bold;color:#7f0055">int</span><span style="color:#000000"> i=0;i&lt;erreurs.size();i++){</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            out.println(</span><span style="color:#2a00ff">&quot;&lt;li&gt;&quot;</span><span style="color:#000000"> + (String) erreurs.get(i) + </span><span style="color:#2a00ff">&quot;&lt;/li&gt;\n&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        }</span><span style="color:#3f7f5f">//for</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        }//for</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#bf5f3f">%&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">ul</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">br</span><span style="color:#008080">&gt;</span></span></span>
@@ -1026,16 +1028,16 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">a</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">body</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 </code></pre></div>
 
-<p>La pagina JSP recupera l&#x27;elenco degli errori dalla richiesta (riga 8) e lo visualizza utilizzando un ciclo Java (righe 19–23). La pagina mescola codice HTML e Java, il che può essere problematico se la pagina deve essere gestita da un web designer che generalmente non comprende il codice Java. Per evitare questa commistione, si utilizzano le librerie di tag per aggiungere nuove funzionalità alle pagine JSP. Con la libreria di tag JSTL (Java Standard Tag Library), la vista precedente diventa la seguente:</p>
+<p>La pagina JSP recupera l&#x27;elenco degli errori dalla richiesta (riga 8) e lo visualizza utilizzando un ciclo Java (righe 19-23). La pagina mescola codice HTML e codice Java, il che può essere problematico se la pagina deve essere gestita da un grafico che, in genere, non comprenderà il codice Java. Per evitare questa commistione, si utilizzano librerie di tag che offriranno nuove possibilità alle pagine JSP. Con la libreria di tag JSTL (Java Standard Tag Library), la vista precedente diventa la seguente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-html">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@ </span><span style="color:#3f7f7f">page </span><span style="color:#7f007f">language</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;java&quot; </span><span style="color:#7f007f">contentType</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;text/html; charset=ISO-8859-1&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#2a00ff">    </span><span style="color:#7f007f">pageEncoding</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;ISO-8859-1&quot;</span><span style="color:#bf5f3f">%&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;!</span><span style="color:#3f7f7f">DOCTYPE </span><span style="color:#000080">HTML </span><span style="color:#808080">PUBLIC </span><span style="color:#000080">&quot;-//W3C//DTD HTML 4.01 Transitional//EN&quot;</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#bf5f3f">&lt;%@ </span><span style="color:#3f7f7f">taglib </span><span style="color:#7f007f">uri</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;/WEB-INF/c.tld&quot; </span><span style="color:#7f007f">prefix</span><span style="color:#000000">=</span><span style="color:#2a00ff">&quot;c&quot; </span><span style="color:#bf5f3f">%&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">html</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">head</span><span style="color:#008080">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">      </span><span style="color:#008080">&lt;</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;</span><span style="color:#000000">Personne</span><span style="color:#008080">&lt;/</span><span style="color:#3f7f7f">title</span><span style="color:#008080">&gt;</span></span></span>
@@ -1061,11 +1063,11 @@
 <p>Il tag (riga 4)</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>&lt;%@ taglib uri=&quot;/WEB-INF/c.tld&quot; prefix=&quot;c&quot; %&gt;
 </code></pre></div>
-<p>indica l&#x27;uso di una libreria di tag definita nel file [/WEB-INF/c.tld]. Questi tag saranno utilizzati nel codice della pagina, preceduti dalla lettera <strong>c</strong> (prefix=&quot;c&quot;). È possibile utilizzare qualsiasi prefisso a propria scelta. In questo caso, <strong>c</strong> sta per [core]. I prefissi consentono di utilizzare librerie di tag che potrebbero avere nomi identici per determinati tag. L&#x27;uso di un prefisso risolve qualsiasi ambiguità. La nuova pagina <strong>non contiene più codice Java</strong> nei due punti in cui era presente in precedenza:</p>
+<p>indica l&#x27;utilizzo di una libreria di tag la cui definizione si trova nel file [/WEB-INF/c.tld]. Questi tag saranno utilizzati nel codice della pagina, preceduti dal prefisso <strong>c</strong> (prefix=&quot;c&quot;). È possibile utilizzare qualsiasi prefisso a propria scelta. In questo caso, <strong>c</strong> sta per [core]. I prefissi consentono di utilizzare librerie di tag che potrebbero avere nomi identici per alcuni tag. L’uso del prefisso elimina l’ambiguità. La nuova pagina <strong>non contiene più codice Java</strong> nei due punti in cui era presente in precedenza:</p>
 <ul>
-  <li>recupero del modello di pagina [errors, returnFormLink] (sezione rimossa)
+  <li>il recupero del modello della pagina [erreurs, lienRetourFormulaire] (parte rimossa)
   </li>
-  <li>visualizzazione dell&#x27;elenco degli errori (righe 13–15)
+  <li>la visualizzazione dell&#x27;elenco degli errori (righe 13-15)
   </li>
 </ul>
 
@@ -1077,44 +1079,44 @@
 </code></pre></div>
 
 <ul>
-  <li>Il tag<b> &lt;forEach&gt; </b>viene utilizzato per definire un ciclo
+  <li>il tag <b>&lt;forEach&gt; </b>serve a delimitare un ciclo
   </li>
-  <li>La notazione<b> ${variable} </b>viene utilizzata per visualizzare il valore di una variabile
+  <li>La notazione <b>${variabile} </b>serve a scrivere il valore di una variabile
   </li>
 </ul>
 
 <p>Il tag <strong>&lt;forEach&gt;</strong> presenta qui due attributi:</p>
 <ul>
-  <li><b>items=&quot;${errors}&quot; </b>specifica la collezione di oggetti su cui eseguire l&#x27;iterazione. In questo caso, la collezione è l&#x27;oggetto <b>errors</b>. Dove si trova? La pagina JSP cerca un attributo denominato &quot;errors&quot; in modo progressivo e nel seguente ordine:
+  <li><b>items=&quot;${errori}&quot; </b>indica la collezione di oggetti su cui eseguire l&#x27;iterazione. In questo caso, la collezione è l&#x27;oggetto <b>«errori</b>». Dove si trova quest&#x27;ultimo? La pagina JSP cerca un attributo denominato «errori» in successione e nell&#x27;ordine in:
     <ul>
-      <li>l&#x27;oggetto [request], che rappresenta la richiesta inviata dal controller: <b>request.getAttribute(&quot;errors&quot;)</b>
+      <li>l’oggetto [request] che rappresenta la richiesta trasmessa dal controller: <b>request.getAttribute(&quot;errori&quot;)</b>
       </li>
-      <li>l&#x27;oggetto [session], che rappresenta la sessione del client: <b>session.getAttribute(&quot;errors&quot;)</b>
+      <li>l’oggetto [session] che rappresenta la sessione del cliente: <b>session.getAttribute(&quot;errori&quot;)</b>
       </li>
-      <li>l&#x27;oggetto [application], che rappresenta il contesto dell&#x27;applicazione web: <b>application.getAttribute(&quot;errors&quot;)</b>
+      <li>l&#x27;oggetto [application] che rappresenta il contesto dell&#x27;applicazione web: <b>application.getAttribute(&quot;errori&quot;)</b>
       </li>
     </ul>
   </li>
 </ul>
 
-<p>La collezione indicata dall&#x27;attributo <em><em><code>items**</code> può assumere varie forme: </em>array</em>, <em>ArrayList</em>, oggetto che implementa l&#x27;interfaccia *<code>List*</code>, ecc.</p>
+<p>La collezione indicata dall&#x27;attributo <strong>items</strong> può assumere diverse forme: <em>tableau</em>, <em>ArrayList</em>, oggetto che implementa l&#x27;interfaccia <em>List</em>, ...</p>
 <ul>
-  <li><b>var=&quot;error&quot; </b>viene utilizzato per denominare l&#x27;elemento corrente della collezione in fase di elaborazione. Il ciclo &lt;forEach&gt; verrà eseguito in successione per ciascun elemento della collezione <b>items</b>. All&#x27;interno del ciclo, l&#x27;elemento della collezione in fase di elaborazione verrà quindi indicato qui come <b>error</b>.
+  <li><b>var=&quot;errore&quot; </b>serve ad assegnare un nome all&#x27;elemento corrente della collezione in fase di elaborazione. Il ciclo &lt;forEach&gt; verrà eseguito in successione per ciascun elemento della collezione <b>items</b>. All&#x27;interno del ciclo, l&#x27;elemento della collezione in fase di elaborazione sarà quindi indicato qui come <b>errore</b>.
   </li>
 </ul>
 
-<p>La sintassi <strong>${error}</strong> inserisce il valore della variabile <strong>error</strong> nel testo. Questa variabile non è necessariamente una stringa. JSTL utilizza il metodo <strong>error.toString()</strong> per inserire il valore della variabile <strong>error</strong>. Invece della sintassi <strong>${error}</strong>, è possibile utilizzare anche il tag <strong>&lt;c:out value=&quot;${error}&quot;/&gt;</strong>.</p>
+<p>La notazione <strong>${erreur}</strong> inserisce il valore della variabile <strong>&quot;erreur&quot;</strong> nel testo. Questa variabile non è necessariamente una stringa di caratteri. JSTL utilizza il metodo <strong>erreur.toString()</strong> per inserire il valore della variabile <strong>&quot;erreur&quot;</strong>. Al posto della notazione <strong>${errore}</strong>, è possibile utilizzare anche il tag <strong>&lt;c:out value=&quot;${errore}&quot;/&gt;</strong>.</p>
 <p>Tornando al nostro esempio di visualizzazione degli errori:</p>
 <ul>
-  <li>il controller inserirà un <i>ArrayList </i>di messaggi di errore, ovvero un <i>ArrayList </i>di oggetti <i>String</i>, nella richiesta inviata alla pagina JSP: <b>request.setAttribute(&quot;errors&quot;, errors)</b>, dove <b>errors </b>è <i>l&#x27;ArrayList</i>;
+  <li>il controller inserirà nella richiesta trasmessa alla pagina JSP un <i>ArrayList </i>di messaggi di errore, quindi un <i>ArrayList </i>di oggetti <i>String</i>: <b>request.setAttribute(&quot;errori&quot;, errori) </b>dove &quot;<b>errori&quot; </b>è il <i>ArrayList</i>;
   </li>
-  <li>grazie all&#x27;attributo <b>items=&quot;${errors}&quot;</b>, la pagina JSP cercherà un attributo denominato <b>errors</b>, in successione nella <b>richiesta</b>, nella <b>sessione </b>e <b>nell&#x27;applicazione</b>. Lo troverà nella richiesta: <b>request.getAttribute(&quot;errors&quot;) </b>restituirà <i>l&#x27;ArrayList </i>inserito nella richiesta dal controller;
+  <li>a causa dell’attributo <b>items=&quot;${errori}&quot;</b>, la pagina JSP cercherà un attributo denominato &quot;<b>errori</b>&quot;, in successione nella <b>query</b>, nella <b>sessione </b>e <b>nell’applicazione</b>. Lo troverà nella richiesta: <b>request.getAttribute(&quot;errori&quot;) </b>restituirà il <i>ArrayList </i>inserito nella richiesta dal controller;
   </li>
-  <li>La variabile <i>error </i>dell&#x27;attributo<b> var=&quot;error&quot; </b>farà quindi riferimento all&#x27;elemento corrente <i>dell&#x27;ArrayList</i>, che è un oggetto <i>String</i>. Il metodo<b> error.toString() </b>inserirà il valore di questa <i>String </i>— in questo caso, un messaggio di errore — nell&#x27;output HTML della pagina.
+  <li>la variabile <i>erreur </i>dell’attributo <b>var=&quot;errore&quot; </b>indicherà quindi l’elemento corrente di <i>ArrayList</i>, ovvero un oggetto <i>String</i>. Il metodo <b>erreur.toString() </b>inserirà il valore di questo <i>String</i>, in questo caso un messaggio di errore, nel flusso HTML della pagina.
   </li>
 </ul>
 
-<p>Gli oggetti nella collezione elaborata dal tag &lt;forEach&gt; possono essere più complessi di semplici stringhe. Prendiamo l&#x27;esempio di una pagina JSP che visualizza un elenco di articoli:</p>
+<p>Gli oggetti della collezione gestita dal tag &lt;forEach&gt; possono essere più complessi di semplici stringhe di caratteri. Prendiamo l’esempio di una pagina JSP che visualizza un elenco di articoli:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-1-1">1</a></span>
 <span class="normal"><a href="#__codelineno-1-2">2</a></span>
 <span class="normal"><a href="#__codelineno-1-3">3</a></span>
@@ -1129,19 +1131,19 @@
 <a id="__codelineno-1-6" name="__codelineno-1-6"></a>                <span class="p">&lt;/</span><span class="nt">tr</span><span class="p">&gt;</span>
 <a id="__codelineno-1-7" name="__codelineno-1-7"></a>     <span class="p">&lt;/</span><span class="nt">c:forEach</span><span class="p">&gt;</span>
 </code></pre></div></td></tr></table></div>
-<p>dove [listarticles] è un <em>ArrayList</em> di oggetti di tipo [Article], che supponiamo essere un JavaBean con i campi [id, name, price, currentStock, minimumStock], ciascuno dei quali ha i propri metodi <strong>get</strong> e <strong>set</strong>. L&#x27;oggetto [listarticles] è stato inserito nella richiesta dal controller. La pagina JSP precedente lo recupera dall&#x27;attributo <strong>items</strong> del tag <strong>forEach</strong>. L&#x27;oggetto <strong>articolo</strong> corrente (var=&quot;article&quot;) si riferisce quindi a un oggetto di tipo [Article]. Consideriamo il tag alla riga 3:</p>
+<p>dove [listarticles] è un <em>ArrayList</em> di oggetti di tipo [Article], che si suppone essere un Javabean con i campi [id, nom, prix, stockActuel, stockMinimum], ciascuno dei quali è accompagnato dai relativi metodi <strong>get</strong> e <strong>set</strong>. L&#x27;oggetto [listarticles] è stato inserito nella richiesta dal controller. La pagina precedente JSP lo recupererà nell&#x27;attributo <strong>items</strong> del tag <strong>forEach</strong>. L&#x27;oggetto corrente <strong>«article»</strong> (var=&quot;article&quot;) indica quindi un oggetto di tipo [Article]. Consideriamo il tag della riga 3:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>&lt;c:out value=&quot;${article.nom}&quot;/&gt;
 </code></pre></div>
-<p>Cosa significa <em>${article.nom}</em>? In realtà, diverse cose a seconda della natura dell&#x27;oggetto <strong>article</strong>. Per ottenere il valore di <strong>article.nom</strong>, la pagina JSP proverà due cose:</p>
+<p>Cosa significa <em>${article.nom}</em>? In realtà, diverse cose a seconda della natura dell&#x27;oggetto <strong>&quot;articolo&quot;</strong>. Per ottenere il valore di <strong>article.nom</strong>, la pagina JSP proverà due cose:</p>
 <ol>
-  <li><b>article.getNom() </b>- nota l&#x27;ortografia <b>getNom </b>per recuperare il campo <b>nome </b>(standard JavaBean)
+  <li><b>article.getNom() </b>– si noti la grafia <b>getNom </b>per recuperare il campo <b>«nome» </b>(standard JavaBean)
   </li>
-  <li>article.get(&quot;name&quot;)
+  <li>article.get(&quot;nome&quot;)
   </li>
 </ol>
 
-<p>L&#x27;oggetto [article] può quindi essere un bean con un <strong>campo</strong> &quot;<strong>name&quot;</strong> o un dizionario con una <strong>chiave</strong> &quot;<strong>name&quot;</strong>.</p>
-<p>Non ci sono limiti alla profondità dell&#x27;oggetto in fase di elaborazione. Pertanto, il tag </p>
+<p>L&#x27;oggetto [article] può quindi essere un bean con un <strong>campo &quot;nom</strong>&quot; oppure un dizionario con una <strong>chiave &quot;nom&quot;</strong>.</p>
+<p>Non ci sono limiti alla gerarchia dell’oggetto trattato. Pertanto, il tag </p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>&lt;c:out value=&quot;${individu.enfants[1].nom}&quot;/&gt;
 </code></pre></div>
 <p>consente di elaborare un oggetto [individu] del seguente tipo:</p>
@@ -1149,25 +1151,25 @@
 <a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>    private String nom;
 <a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>    private String prénom;
 <a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>    private Individu[] enfants;
-<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>    // méthodes de la norme Javabean
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>     // metodi dello standard JavaBean
 <a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>    public String getNom(){ return nom;}
 <a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>    public String getPrénom(){ return prénom;}
 <a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>    public Individu getEnfants(int i){ return enfants[i];}
 <a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>}
 </code></pre></div>
-<p>Per ottenere il valore di <strong>${person.children[1].lastName}</strong>, la pagina JSP proverà vari metodi, tra cui questo, che avrà esito positivo:</p>
-<p><strong>person.getChildren(1).getLastName()</strong> dove <strong>person</strong> si riferisce a un oggetto di tipo <strong>Person</strong>.</p>
-<h3 id="802-installazione-ed-esplorazione-della-libreria-jstl">8.0.2. <span style="color: #4f81bd">Installazione ed esplorazione della libreria JSTL</span></h3>
-<p>Le spiegazioni fornite sopra sono sufficienti per l&#x27;applicazione che ci interessa, ma la libreria di tag JSTL offre altri tag oltre a quelli presentati. Per esplorarli, è possibile eseguire un tutorial incluso nel pacchetto della libreria.</p>
-<p>Utilizzeremo l&#x27;implementazione JSTL 1.1 del progetto [Jakarta Taglibs] disponibile all&#x27;URL [http://jakarta.apache.org/taglibs/] (maggio 2006):</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000186000001C4E7F0C560.png" width="273" height="316" style="display:inline-block; margin:4px;width:7.22cm;height:8.368cm;" class="odt-zoomable" data-zoom-src="images/1000000000000186000001C4E7F0C560.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000023D00000165B503AE20.png" width="340" height="212" style="display:inline-block; margin:4px;width:8.999cm;height:5.607cm;" class="odt-zoomable" data-zoom-src="images/100000000000023D00000165B503AE20.png" /></td></tr></table>
+<p>Per ottenere il valore di <strong>${individu.enfants[1].nom}</strong>, la pagina JSP proverà diversi metodi, tra cui questo che avrà esito positivo:</p>
+<p><strong>individu.getEnfants(1).getNom(),</strong> dove <strong>«individuo»</strong> indica un oggetto di tipo <strong>Individuo</strong>.</p>
+<h3 id="802-installare-e-scoprire-la-libreria-jstl">8.0.2. <span style="color: #4f81bd">Installare e scoprire la libreria JSTL</span></h3>
+<p>Le spiegazioni fornite in precedenza saranno sufficienti per l’applicazione che ci interessa, ma la libreria di tag JSTL offre altri tag oltre a quelli presentati. Per scoprirli, è possibile installare un tutorial fornito nel pacchetto della libreria.</p>
+<p>Utilizzeremo l’implementazione JSTL 1.1 del progetto [Jakarta Taglibs] disponibile all’URL [http://jakarta.apache.org/taglibs/] (maggio 2006):</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000186000001C4E7F0C560.png" width="273" height="316" style="display:inline-block; margin:4px;width:7.22cm;height:8.37cm;" class="odt-zoomable" data-zoom-src="images/1000000000000186000001C4E7F0C560.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000023D00000165B503AE20.png" width="340" height="212" style="display:inline-block; margin:4px;width:8.999cm;height:5.606cm;" class="odt-zoomable" data-zoom-src="images/100000000000023D00000165B503AE20.png" /></td></tr></table>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000239000000CBD3AD20D0.png" width="313" height="112" style="display:inline-block; margin:4px;width:8.28cm;height:2.955cm;" class="odt-zoomable" data-zoom-src="images/1000000000000239000000CBD3AD20D0.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000018B000000B72CDDEBBD.png" width="276" height="128" style="display:inline-block; margin:4px;width:7.31cm;height:3.387cm;" class="odt-zoomable" data-zoom-src="images/100000000000018B000000B72CDDEBBD.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000239000000CBD3AD20D0.png" width="313" height="111" style="display:inline-block; margin:4px;width:8.28cm;height:2.949cm;" class="odt-zoomable" data-zoom-src="images/1000000000000239000000CBD3AD20D0.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000018B000000B72CDDEBBD.png" width="276" height="128" style="display:inline-block; margin:4px;width:7.31cm;height:3.39cm;" class="odt-zoomable" data-zoom-src="images/100000000000018B000000B72CDDEBBD.png" /></td></tr></table>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000001660000009A06C1020D.png" width="251" height="108" style="display:inline-block; margin:4px;width:6.63cm;height:2.852cm;" class="odt-zoomable" data-zoom-src="images/10000000000001660000009A06C1020D.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000018F000000A52D565636.png" width="279" height="116" style="display:inline-block; margin:4px;width:7.391cm;height:3.057cm;" class="odt-zoomable" data-zoom-src="images/100000000000018F000000A52D565636.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000001660000009A06C1020D.png" width="251" height="108" style="display:inline-block; margin:4px;width:6.63cm;height:2.85cm;" class="odt-zoomable" data-zoom-src="images/10000000000001660000009A06C1020D.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000018F000000A52D565636.png" width="279" height="116" style="display:inline-block; margin:4px;width:7.391cm;height:3.06cm;" class="odt-zoomable" data-zoom-src="images/100000000000018F000000A52D565636.png" /></td></tr></table>
 
-<p>Il file ZIP scaricato contiene quanto segue:</p>
-<p><img src="images/10000000000000C0000000CC673C6073.png" width="135" height="143" style="width:3.56cm;height:3.784cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C0000000CC673C6073.png" /></p>
+<p>Il file zip scaricato contiene quanto segue:</p>
+<p><img src="images/10000000000000C0000000CC673C6073.png" width="135" height="143" style="width:3.56cm;height:3.78cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C0000000CC673C6073.png" /></p>
 <p>I due file con estensione .war sono archivi di applicazioni web:</p>
 <ul>
   <li>standard-doc: documentazione sui tag JSTL
@@ -1176,46 +1178,46 @@
   </li>
 </ul>
 
-<p><a id="jstl-deploiement-doc"></a>Distribuiremo questa applicazione all&#x27;interno di Tomcat. Avviamo Tomcat utilizzando l&#x27;opzione appropriata nel menu [Start], quindi inseriamo l&#x27;URL [http://localhost:8080] e seguiamo il link [Tomcat Manager]:</p>
-<p><img src="images/10000000000001530000012EC9798919.png" width="237" height="211" style="width:6.279cm;height:5.593cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001530000012EC9798919.png" /></p>
-<p>Viene quindi visualizzata una pagina di autenticazione. Effettuiamo l&#x27;accesso come <em>manager/manager</em> <strong><em>o</em></strong> <em>admin/admin</em>, come illustrato nella sezione<a href="#tomcat-manager"><u><span style="color: #0563c1"> 2.3.3</span></u></a>.</p>
-<p><img src="images/10000000000001F8000000D67A462871.png" width="353" height="150" style="width:9.329cm;height:3.962cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F8000000D67A462871.png" /></p>
-<p>Viene visualizzata una pagina che elenca le applicazioni attualmente distribuite in Tomcat:</p>
-<p><img src="images/100000000000039F0000016C59E0553F.png" width="649" height="255" style="width:17.17cm;height:6.742cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000039F0000016C59E0553F.png" /></p>
-<p>È possibile aggiungere una nuova applicazione utilizzando i moduli nella parte inferiore della pagina:</p>
+<p><span id="jstl-deploiement-doc" name="jstl-deploiement-doc" class="odt-bookmark-anchor"></span>Distribuiremo quest&#x27;ultima applicazione all&#x27;interno di Tomcat. Avviamo Tomcat tramite l&#x27;opzione appropriata del menu [Démarrer], quindi inseriamo l&#x27;URL [http://localhost:8080] e seguiamo il link [Tomcat Manager]:</p>
+<p><img src="images/10000000000001530000012EC9798919.png" width="237" height="211" style="width:6.279cm;height:5.59cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001530000012EC9798919.png" /></p>
+<p>Viene quindi visualizzata una pagina di autenticazione. Effettuiamo l’accesso come <em>manager / manager</em> <strong><em>o</em></strong> <em>admin / admin</em>, come illustrato nel paragrafo<a href="gli-strumenti-utilizzati-nel-documento.html#tomcat-manager"><u><span style="color: #0563c1"> 2.3.3</span></u></a>.</p>
+<p><img src="images/10000000000001F8000000D67A462871.png" width="353" height="150" style="width:9.329cm;height:3.96cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001F8000000D67A462871.png" /></p>
+<p>Otteniamo una pagina che elenca le applicazioni attualmente distribuite in Tomcat:</p>
+<p><img src="images/100000000000039F0000016C59E0553F.png" width="649" height="255" style="width:17.17cm;height:6.74cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000039F0000016C59E0553F.png" /></p>
+<p>Possiamo aggiungere una nuova applicazione tramite i moduli situati in fondo alla pagina:</p>
 <p><img src="images/100000000000024D0000007303A3AD27.png" width="412" height="81" style="width:10.91cm;height:2.131cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000024D0000007303A3AD27.png" /></p>
-<p>Utilizziamo il pulsante [Sfoglia] per selezionare un file .war da distribuire.</p>
+<p>Utilizziamo il pulsante [Parcourir] per selezionare un file .war da distribuire.</p>
 <p><img src="images/100000000000024F0000006B8D265A8B.png" width="413" height="75" style="width:10.94cm;height:1.981cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000024F0000006B8D265A8B.png" /></p>
-<p>Lo screenshot non lo mostra, ma abbiamo selezionato il file [standard-examples.war] dalla distribuzione JSTL scaricata. Il pulsante [Deploy] salva e distribuisce questa applicazione all&#x27;interno di Tomcat.</p>
-<p><img src="images/10000000000002D200000072144A90DD.png" width="505" height="80" style="width:13.37cm;height:2.111cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002D200000072144A90DD.png" /></p>
-<p>L&#x27;applicazione [/standard-examples] è stata distribuita con successo. La avviamo:</p>
+<p>Lo screenshot non lo mostra, ma abbiamo selezionato il file [standard-examples.war] dalla distribuzione JSTL scaricata. Il pulsante [Deploy] salva e distribuisce questa applicazione all’interno di Tomcat.</p>
+<p><img src="images/10000000000002D200000072144A90DD.png" width="505" height="80" style="width:13.37cm;height:2.11cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000002D200000072144A90DD.png" /></p>
+<p>L&#x27;applicazione [/standard-examples] è stata correttamente distribuita. La avviamo:</p>
 <p><img src="images/10000000000001D30000019D2D8DA0CD.png" width="327" height="289" style="width:8.65cm;height:7.65cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001D30000019D2D8DA0CD.png" /></p>
-<p>Si invitano i lettori a seguire i vari link forniti in questa pagina per trovare esempi su come utilizzare i tag JSTL.</p>
-<p>L&#x27;applicazione [standard-doc] può essere distribuita allo stesso modo dal file [standard-doc.war]. Fornisce accesso a informazioni piuttosto tecniche sulla libreria JSTL. È di minore interesse per i principianti.</p>
-<h3 id="803-utilizzo-di-jstl-in-unapplicazione-web">8.0.3. <span style="color: #4f81bd">Utilizzo di JSTL in un&#x27;applicazione Web</span></h3>
-<p>Negli esempi forniti con la libreria JSTL 1.2, le pagine JSP iniziano con il seguente tag:</p>
+<p>Si invita il lettore a seguire i vari link presenti in questa pagina quando cerca esempi di utilizzo dei tag JSTL.</p>
+<p>L&#x27;applicazione [standard-doc] potrà essere distribuita allo stesso modo a partire dal file [standard-doc.war]. Essa fornisce accesso a informazioni piuttosto tecniche sulla libreria JSTL. Presenta minore interesse per i principianti.</p>
+<h3 id="803-utilizzo-di-jstl-in-unapplicazione-web">8.0.3. <span style="color: #4f81bd">Utilizzo di JSTL in un&#x27;applicazione web</span></h3>
+<p>Negli esempi forniti con la libreria JSTL 1.2, le pagine JSP contengono all’inizio del file il seguente tag:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>&lt;%@ taglib prefix=&quot;c&quot; uri=&quot;http://java.sun.com/jsp/jstl/core&quot; %&gt;
 </code></pre></div>
-<p>Abbiamo già incontrato questo tag nella Sezione<a href="#balise-taglib"><u><span style="color: #0563c1"> 8.1.1</span></u></a> e ne abbiamo fornito una breve spiegazione:</p>
+<p>Abbiamo già incontrato questo tag nel paragrafo<a href="#balise-taglib"><u><span style="color: #0563c1"> 8.1.1</span></u></a>, dove ne abbiamo fornito una breve spiegazione:</p>
 <ul>
-  <li>[uri]: URI (Uniform Resource Identifier) in cui si trovano le definizioni dei tag utilizzati nella pagina. Questo URI verrà utilizzato dal server web quando la pagina JSP viene tradotta in codice Java per diventare un servlet. Viene utilizzato anche dagli strumenti di sviluppo di pagine web per verificare la sintassi corretta dei tag utilizzati nella pagina o per fornire suggerimenti di completamento automatico. Quando si inizia a digitare un tag, uno strumento che conosce la libreria può suggerire all&#x27;utente i possibili attributi per quel tag.
+  <li>[uri]: URI (Uniform Resource Identifier), dove si trova la definizione dei tag utilizzati nella pagina. Questo URI verrà utilizzato dal server web quando la pagina JSP verrà tradotta in codice Java per diventare un servlet. Viene inoltre utilizzato dagli strumenti di sviluppo di pagine web per verificare la corretta sintassi dei tag utilizzati nella pagina o per fornire un suggerimento durante la digitazione. Quando si inizia a digitare un tag, uno strumento che conosce la libreria può quindi suggerire all’utente gli attributi possibili per quel tag.
   </li>
-  <li>[prefisso]: prefisso che identifica questi tag nella pagina
+  <li>[prefix]: prefisso che identifica questi tag nella pagina
   </li>
 </ul>
 
-<p>L&#x27;URI [http://java.sun.com/jsp/jstl/core] non può essere utilizzato se non si è connessi a Internet. In questo caso, è possibile collocare il file di definizione dei tag localmente. Diversi file di questo tipo sono forniti con la distribuzione JSTL 1.2 nella cartella [tld] (Tag Language Definition):</p>
+<p>L&#x27;URI [http://java.sun.com/jsp/jstl/core] non è utilizzabile se non si è connessi alla rete Internet pubblica. In questo caso, è possibile salvare localmente il file di definizione dei tag. Diversi file di questo tipo sono forniti con la distribuzione JSTL 1.2 nella cartella [tld] (Tag Language Definition):</p>
 <p><img src="images/10000000000000C90000012E11247D3A.png" width="141" height="211" style="width:3.72cm;height:5.59cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C90000012E11247D3A.png" /></p>
-<p>JSTL è in realtà una raccolta di librerie di tag. Useremo solo la libreria [c.tld], nota come libreria &quot;core&quot;. Collocheremo il file [c.tld] menzionato sopra nella cartella [WEB-INF] delle nostre applicazioni:</p>
-<p><img src="images/1000000000000076000000440B082809.png" width="82" height="47" style="width:2.18cm;height:1.256cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000076000000440B082809.png" /></p>
-<p>e includeremo il seguente tag nelle nostre pagine JSP per dichiarare l&#x27;uso della libreria &quot;core&quot;:</p>
+<p>JSTL è in realtà un insieme di librerie di tag. Utilizzeremo solo la libreria [c.tld], detta libreria &quot;core&quot;. Inseriremo il file [c.tld] sopra indicato nella cartella [WEB-INF] delle nostre applicazioni:</p>
+<p><img src="images/1000000000000076000000440B082809.png" width="82" height="48" style="width:2.18cm;height:1.259cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000076000000440B082809.png" /></p>
+<p>e inseriremo il seguente tag nelle nostre pagine JSP per dichiarare l’utilizzo della libreria “core”:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>&lt;%@ taglib uri=&quot;/WEB-INF/c.tld&quot; prefix=&quot;c&quot; %&gt;
 </code></pre></div>
-<p>Sebbene l&#x27;uso delle librerie di tag ci consenta di evitare di inserire codice Java nelle pagine JSP, questi tag vengono ovviamente tradotti in codice Java quando la pagina JSP viene compilata in un servlet Java. Essi utilizzano classi definite in due file JAR [jstl.jar, standard.jar] presenti nella cartella [lib] della distribuzione JSTL:</p>
-<p><img src="images/10000000000000760000005B7B91247B.png" width="83" height="64" style="width:2.191cm;height:1.69cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000760000005B7B91247B.png" /></p>
-<p>Questi due file JAR vengono inseriti nella cartella [WEB-INF/lib] delle nostre applicazioni:</p>
-<p><img src="images/100000000000009D000000613B95D366.png" width="110" height="68" style="width:2.91cm;height:1.797cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000009D000000613B95D366.png" /></p>
-<p>Ora disponiamo delle nozioni di base per affrontare la prossima versione della nostra applicazione di esempio.</p>
+<p>Sebbene l’uso delle librerie di tag ci consenta di evitare di inserire codice Java nelle pagine JSP, tali tag vengono ovviamente tradotti in codice Java durante la conversione della pagina JSP in un servlet Java. Essi utilizzano classi definite in due file [jstl.jar, standard.jar] che si trovano nella cartella [lib] della distribuzione JSTL:</p>
+<p><img src="images/10000000000000760000005B7B91247B.png" width="83" height="63" style="width:2.191cm;height:1.679cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000760000005B7B91247B.png" /></p>
+<p>Questi due archivi si trovano nella cartella [WEB-INF/lib] delle nostre applicazioni:</p>
+<p><img src="images/100000000000009D000000613B95D366.png" width="110" height="68" style="width:2.91cm;height:1.799cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000009D000000613B95D366.png" /></p>
+<p>Ora disponiamo delle basi per affrontare la versione successiva della nostra applicazione di esempio.</p>
 
 
 

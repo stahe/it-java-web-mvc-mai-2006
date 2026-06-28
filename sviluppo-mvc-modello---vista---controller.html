@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/it-java-web-mvc-mai-2006/sviluppo-mvc-model-view-controller.html">
+        <link rel="canonical" href="https://stahe.github.io/it-java-web-mvc-mai-2006/sviluppo-mvc-modello---vista---controller.html">
       
       
         <link rel="prev" href="nozioni-di-base-sullo-sviluppo-web-in-java.html">
       
       
-        <link rel="next" href="applicazione-web-mvc-person---versione-1.html">
+        <link rel="next" href="applicazione-web-mvc-personne---versione-1.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>4. Sviluppo MVC (Model–View–Controller) - Nozioni di base sullo sviluppo web MVC in Java: una guida pratica</title>
+        <title>4. Sviluppo MVC (Modello – Vista – Controller) - Nozioni di base sullo sviluppo web MVC in Java: una guida pratica</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#4-sviluppo-mvc-modelviewcontroller" class="md-skip">
+        <a href="#4-sviluppo-mvc-modello-vista-controller" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              4. Sviluppo MVC (Model–View–Controller)
+              4. Sviluppo MVC (Modello – Vista – Controller)
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="strumenti-utilizzati-in-questo-documento.html" class="md-nav__link">
+      <a href="gli-strumenti-utilizzati-nel-documento.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Strumenti utilizzati in questo documento
+    2. Gli strumenti utilizzati nel documento
   
 
     
@@ -393,14 +395,14 @@
         
       
       
-      <a href="sviluppo-mvc-model-view-controller.html" class="md-nav__link md-nav__link--active">
+      <a href="sviluppo-mvc-modello---vista---controller.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Sviluppo MVC (Model–View–Controller)
+    4. Sviluppo MVC (Modello – Vista – Controller)
   
 
     
@@ -421,14 +423,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-1.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Applicazione Web MVC [person] – Versione 1
+    5. Applicazione web MVC [personne] – versione 1
   
 
     
@@ -448,14 +450,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-2.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-2.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Applicazione Web MVC [person] – Versione 2
+    6. Applicazione web MVC [personne] – versione 2
   
 
     
@@ -475,14 +477,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-3.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-3.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Applicazione Web MVC [person] – Versione 3
+    7. Applicazione web MVC [personne] – versione 3
   
 
     
@@ -502,14 +504,14 @@
   
   
     <li class="md-nav__item">
-      <a href="la-libreria-di-tag-jstl.html" class="md-nav__link">
+      <a href="la-libreria-dei-tag-jstl.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. La libreria di tag JSTL
+    8. La libreria dei tag JSTL
   
 
     
@@ -529,14 +531,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-4.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-4.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    9. Applicazione Web MVC [person] – Versione 4
+    9. Applicazione web MVC [personne] – versione 4
   
 
     
@@ -556,14 +558,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-5.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-5.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Applicazione Web MVC [person] – Versione 5
+    10. Applicazione web MVC [personne] – versione 5
   
 
     
@@ -583,14 +585,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-6.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-6.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Applicazione Web MVC [person] – Versione 6
+    11. Applicazione web MVC [personne] – versione 6
   
 
     
@@ -610,14 +612,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-7.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-7.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Applicazione Web MVC [person] – Versione 7
+    12. Applicazione web MVC [personne] – versione 7
   
 
     
@@ -637,14 +639,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-8.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-8.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Applicazione Web MVC [person] – Versione 8
+    13. Applicazione web MVC [personne] – versione 8
   
 
     
@@ -671,7 +673,7 @@
   <span class="md-ellipsis">
     
   
-    14. Applicazione web MVC in un'architettura a 3 livelli – Esempio 1
+    14. Applicazione web MVC in un’architettura a 3 livelli – Esempio 1
   
 
     
@@ -718,14 +720,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-in-unarchitettura-a-3-livelli---esempio-2.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-in-unarchitettura-a-tre-livelli---esempio-2.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    16. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 2
+    16. Applicazione web MVC in un’architettura a tre livelli – Esempio 2
   
 
     
@@ -752,7 +754,7 @@
   <span class="md-ellipsis">
     
   
-    17. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 3 – DBMS Firebird
+    17. Applicazione web MVC in un’architettura a 3 livelli – Esempio 3 – DBMS Firebird
   
 
     
@@ -772,14 +774,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-in-unarchitettura-a-3-livelli---esempio-4-postgres.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-in-unarchitettura-a-tre-livelli---esempio-4-postgres.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    18. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 4, Postgres
+    18. Applicazione web MVC in un’architettura a tre livelli – Esempio 4, Postgres
   
 
     
@@ -799,14 +801,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-in-unarchitettura-a-3-livelli---esempio-5-mysql.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-in-unarchitettura-a-tre-livelli---esempio-5-mysql.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 5, MySQL
+    19. Applicazione web MVC in un'architettura a tre livelli – Esempio 5, MySQL
   
 
     
@@ -833,7 +835,7 @@
   <span class="md-ellipsis">
     
   
-    20. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 6, SQL Server Express
+    20. Applicazione web MVC in un’architettura a 3 livelli – Esempio 6, SQL Server Express
   
 
     
@@ -887,7 +889,7 @@
   <span class="md-ellipsis">
     
   
-    22. Il codice dell'articolo
+    22. Il codice dell’articolo
   
 
     
@@ -917,39 +919,39 @@
 
 
 
-<p><a id="mvc-3tier"></a></p>
-<h1 id="4-sviluppo-mvc-modelviewcontroller">4. <span style="color: #365f91">Sviluppo MVC (Model–View–Controller)</span></h1>
-<p>Un&#x27;applicazione web presenta spesso un&#x27;architettura a 3 livelli:</p>
+<p><span id="mvc-3tier" name="mvc-3tier" class="odt-bookmark-anchor"></span></p>
+<h1 id="4-sviluppo-mvc-modello-vista-controller">4. <span style="color: #365f91">Sviluppo MVC (Modello – Vista – Controller)</span></h1>
+<p>Un’applicazione web presenta spesso un’architettura a tre livelli:</p>
 <p><img src="images/1000000000000440000000AA79C81013.png" width="544" height="85" style="width:14.393cm;height:2.249cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000440000000AA79C81013.png" /></p>
 <ul>
-  <li>il livello [<b>DAO</b>] gestisce l&#x27;accesso ai dati, il più delle volte dati persistenti all&#x27;interno di un DBMS. Ma questi possono anche essere dati provenienti da sensori, dalla rete, ecc.
+  <li>il livello [dao] si occupa dell’accesso ai dati, il più delle volte dati persistenti all’interno di un SGBD. Ma possono essere anche dati provenienti da sensori, dalla rete, ...
   </li>
-  <li>il livello [<b>business</b>] implementa gli algoritmi &quot;aziendali&quot; dell&#x27;applicazione. Questo livello è indipendente da qualsiasi forma di interfaccia utente. Pertanto, deve essere utilizzabile con un&#x27;interfaccia console, un&#x27;interfaccia web o un&#x27;interfaccia client avanzata. Deve quindi essere testabile al di fuori dell&#x27;interfaccia web, in particolare con un&#x27;interfaccia console. Questo è generalmente il livello più stabile dell&#x27;architettura. Non cambia se l&#x27;interfaccia utente o il metodo di accesso ai dati necessari per il funzionamento dell&#x27;applicazione vengono modificati. 
+  <li>il livello [metier] implementa gli algoritmi &quot;di business&quot; dell&#x27;applicazione. Questo livello è indipendente da qualsiasi forma di interfaccia con l&#x27;utente. Deve quindi essere utilizzabile sia con un&#x27;interfaccia da console, sia con un&#x27;interfaccia web, sia con un&#x27;interfaccia client ricca. Deve quindi poter essere testato al di fuori dell&#x27;interfaccia web e, in particolare, con un&#x27;interfaccia da console. È generalmente il livello più stabile dell&#x27;architettura. Non cambia se si modifica l&#x27;interfaccia utente o il modo di accedere ai dati necessari al funzionamento dell&#x27;applicazione. 
   </li>
-  <li>Il livello [<b>interfaccia utente</b>], ovvero l&#x27;interfaccia (spesso grafica) che consente all&#x27;utente di controllare l&#x27;applicazione e di ricevere informazioni da essa.
+  <li>il livello [interface utilisateur], che costituisce l’interfaccia (spesso grafica) che consente all’utente di gestire l’applicazione e di ricevere informazioni da essa.
   </li>
 </ul>
 
-<p>La comunicazione scorre da sinistra a destra:</p>
+<p>La comunicazione avviene da sinistra a destra:</p>
 <ul>
-  <li>l&#x27;utente effettua una richiesta al livello [<b>interfaccia utente</b>]
+  <li>l’utente invia una richiesta al livello [interface utilisateur]
   </li>
-  <li>questa richiesta viene formattata dal livello [<b>interfaccia utente</b>] e trasmessa al livello [<b>logica di business</b>]
+  <li>questa richiesta viene formattata dal livello [interface utilisateur] e trasmessa al livello [métier]
   </li>
-  <li>se il livello [<b>logica di business</b>] necessita di dati per elaborare questa richiesta, li richiede al livello [<b>DAO</b>]
+  <li>se, per elaborare questa richiesta, il livello [métier] necessita dei dati, li richiede al livello [dao]
   </li>
-  <li>ogni livello interpellato restituisce la propria risposta al livello alla sua sinistra fino a quando la risposta finale raggiunge l&#x27;utente.
+  <li>ogni livello interpellato invia la propria risposta al livello precedente, fino alla risposta finale all’utente.
   </li>
 </ul>
 
-<p>Ai livelli [business] e [DAO] si accede normalmente tramite interfacce Java. Pertanto, il livello [business] conosce solo le interfacce del livello [DAO] e non è a conoscenza delle classi che le implementano. Questo è ciò che garantisce l’indipendenza dei livelli l’uno dall’altro: modificare l’implementazione del livello [DAO] non ha alcun impatto sul livello [business] fintanto che la definizione dell’interfaccia del livello [DAO] rimane invariata. Lo stesso vale tra i livelli [interfaccia utente] e [business].</p>
-<p>L&#x27;architettura MVC (Model–View–Controller) viene implementata nel livello [<strong>interfaccia utente</strong>] quando si tratta di un&#x27;interfaccia web:</p>
+<p>I livelli [métier] e [dao] vengono normalmente utilizzati tramite interfacce Java. Pertanto, il livello [métier] conosce del livello [dao] solo la sua o le sue interfacce e non conosce le classi che le implementano. È questo che garantisce l’indipendenza dei livelli tra loro: modificare l’implementazione del livello [dao] non ha alcuna incidenza sul livello [métier] fintanto che non si interviene sulla definizione dell’interfaccia del livello [dao]. Lo stesso vale per i livelli [interface utilisateur] e [métier].</p>
+<p>L’architettura MVC (Modello – Vista – Controller) si colloca nel livello [interface utilisateur] quando quest’ultimo è un’interfaccia web:</p>
 <p><img src="images/100000000000044A000001096FF0D59E.png" width="549" height="133" style="width:14.526cm;height:3.507cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000044A000001096FF0D59E.png" /></p>
-<p>L&#x27;elaborazione di una richiesta del client segue questi passaggi:</p>
+<p>L’elaborazione di una richiesta da parte di un cliente si svolge secondo le seguenti fasi:</p>
 <ol>
-  <li>Il client invia una richiesta al controller. Il controller gestisce tutte le richieste del client. È il punto di ingresso dell&#x27;applicazione. È la <b>C </b>in MVC.
+  <li>il cliente invia una richiesta al controller. Quest’ultimo gestisce tutte le richieste dei clienti. Rappresenta il punto di ingresso dell’applicazione. È la <b>«C» </b>di MVC.
   </li>
-  <li>Il controller <b>C </b>elabora questa richiesta. Per farlo, potrebbe aver bisogno dell’assistenza del livello business. Una volta elaborata la richiesta del cliente, può generare varie risposte. Un classico esempio è:
+  <li>il controller <b>C </b>elabora questa richiesta. A tal fine, potrebbe aver bisogno dell’aiuto del livello di business. Una volta elaborata la richiesta del cliente, questa può generare diverse risposte. Un esempio classico è:
     <ul>
       <li>una pagina di errore se la richiesta non è stata elaborata correttamente
       </li>
@@ -957,69 +959,69 @@
       </li>
     </ul>
   </li>
-  <li>Il controller sceglie la risposta (= vista) da inviare al client. La scelta della risposta da inviare al client comporta diversi passaggi:
+  <li>il controller sceglie la risposta (= vista) da inviare al cliente. La scelta della risposta da inviare al cliente richiede diverse fasi:
     <ul>
-      <li>selezionare l&#x27;oggetto che genererà la risposta. Questo è chiamato vista <b>V</b>, la <b>V </b>in MVC. Questa scelta dipende generalmente dal risultato dell&#x27;esecuzione dell&#x27;azione richiesta dall&#x27;utente.
+      <li>scegliere l’oggetto che genererà la risposta. È ciò che viene chiamato la vista <b>V</b>, la <b>V </b>di MVC. Questa scelta dipende in genere dal risultato dell’esecuzione dell’azione richiesta dall’utente.
       </li>
-      <li>fornirle i dati necessari per generare questa risposta. Infatti, questa risposta contiene molto spesso informazioni calcolate dal controller. Queste informazioni costituiscono ciò che viene chiamato il modello <b>M</b> della vista, la <b>M </b>in MVC.
+      <li>fornirle i dati necessari per generare tale risposta. Infatti, questa contiene molto spesso informazioni calcolate dal controller. Queste informazioni costituiscono ciò che viene chiamato il modello <b>M </b>della vista, la <b>M </b>di MVC.
       </li>
-      <li>Il passaggio 3 consiste quindi nel selezionare una vista (<b>V) </b>e costruire il modello (<b>M) </b>necessario per essa.
+      <li>La fase 3 consiste quindi nella scelta di una vista <b>V </b>e nella costruzione del modello <b>M </b>necessario per essa.
       </li>
     </ul>
   </li>
-  <li>Il controller <b>C </b>ordina alla vista selezionata di visualizzarsi. Ciò comporta solitamente l&#x27;esecuzione di un metodo specifico della vista <b>V </b>responsabile della generazione della risposta al client. In questo documento, ci riferiremo sia all&#x27;oggetto che genera la risposta al client sia alla risposta stessa come vista. La letteratura MVC non è esplicita su questo punto. Se fosse la risposta a essere chiamata vista, potremmo chiamare l&#x27;oggetto che genera questa risposta generatore di vista.
+  <li>Il controller <b>C </b>richiede alla vista scelta di visualizzarsi. Si tratta, nella maggior parte dei casi, di far eseguire un metodo specifico della vista <b>V </b>incaricato di generare la risposta al cliente. In questo documento, chiameremo «vista» sia l’oggetto che genera la risposta al cliente sia la risposta stessa. La documentazione MVC non è esplicita su questo punto. Se fosse la risposta a doversi chiamare vista, si potrebbe definire generatore di vista l’oggetto che genera tale risposta.
   </li>
-  <li>Il generatore di vista <b>V </b>utilizza il modello <b>M </b>preparato dal controller <b>C </b>per inizializzare le parti dinamiche della risposta che deve inviare al client.
+  <li>Il generatore di vista <b>V </b>utilizza il modello <b>M </b>preparato dal controller <b>C </b>per inizializzare le parti dinamiche della risposta che deve inviare al cliente.
   </li>
-  <li>La risposta viene inviata al cliente. La sua forma esatta dipende dal generatore di vista. Può essere un flusso HTML, un PDF, un file Excel, ecc.
+  <li>La risposta viene inviata al client. La forma esatta di quest’ultima dipende dal generatore di vista. Può trattarsi di un flusso HTML, PDF, Excel, ...
   </li>
 </ol>
 
-<p>La metodologia di sviluppo web MVC non richiede necessariamente strumenti esterni. Pertanto, un&#x27;applicazione web Java con un&#x27;architettura MVC può essere sviluppata utilizzando un semplice JDK e librerie di sviluppo web di base. Un metodo adatto per applicazioni semplici è il seguente:</p>
+<p>La metodologia di sviluppo web MVC non richiede necessariamente strumenti esterni. È quindi possibile sviluppare un’applicazione web Java con un’architettura MVC utilizzando un semplice JDK e le librerie di base per lo sviluppo web. Un metodo utilizzabile per applicazioni semplici è il seguente:</p>
 <ul>
-  <li>Il controller è gestito da un singolo servlet. Questo è il <b>C </b>in MVC.
+  <li>il controllo è gestito da un unico servlet. Si tratta del <b>C </b>di MVC.
   </li>
-  <li>Tutte le richieste del client contengono un attributo <b>&quot;action</b>&quot;, ad esempio (<b>http://.../appli?action=liste</b>).
+  <li>Tutte le richieste del client contengono un attributo <b>«action»</b>, ad esempio (<b>http://.../appli?action=liste</b>).
   </li>
-  <li>A seconda del valore dell&#x27;attributo <b>action</b>, il servlet esegue un metodo interno di tipo [<b>doAction</b>(...)].
+  <li>A seconda del valore dell’attributo <b>«action»</b>, il servlet fa eseguire un metodo interno di tipo [doAction(...)].
   </li>
-  <li>Il metodo [<b>doAction</b>] esegue l&#x27;azione richiesta dall&#x27;utente. A tal fine, utilizza il livello [business] se necessario.
+  <li>Il metodo [doAction] esegue l’azione richiesta dall’utente. A tal fine, se necessario, utilizza il livello [métier].
   </li>
-  <li>A seconda del risultato dell&#x27;esecuzione, il metodo [<b>doAction</b>] decide quale pagina JSP visualizzare. Questa è la View (<b>V) </b>nel modello MVC.
+  <li>A seconda del risultato dell’esecuzione, il metodo [doAction] decide quale pagina JSP visualizzare. Si tratta della vista <b>V </b>del modello MVC.
   </li>
-  <li>La pagina JSP contiene elementi dinamici che devono essere forniti dal servlet. Il metodo [<b>doAction</b>] fornirà questi elementi. Questo è il modello di vista, la <b>M </b>in MVC. Questo modello viene spesso inserito nel contesto della richiesta (request.setAttribute(&quot;key&quot;, &quot;value&quot;), o, meno frequentemente, nel contesto della sessione o dell&#x27;applicazione. Una pagina JSP ha accesso a questi tre contesti.
+  <li>La pagina JSP contiene elementi dinamici che devono essere forniti dal servlet. Il metodo [doAction] fornirà tali elementi. Si tratta del modello della vista, la <b>M </b>di MVC. Questo modello viene solitamente inserito nel contesto della richiesta (request.setAttribute(&quot;chiave&quot;, &quot;valore&quot;)), o, meno frequentemente, nel contesto della sessione o dell&#x27;applicazione. Una pagina JSP ha accesso a questi tre contesti.
   </li>
-  <li>Il metodo [<b>doAction</b>] visualizza la vista passando il flusso di esecuzione alla pagina JSP selezionata. A tal fine, utilizza un&#x27;istruzione del tipo [getServletContext()    .getRequestDispatcher(&quot;pagina JSP&quot;).forward(request, response)].
+  <li>Il metodo [doAction] visualizza la vista trasmettendo il flusso di esecuzione alla pagina JSP selezionata. A tal fine, utilizza un’istruzione del tipo [getServletContext() .getRequestDispatcher(&quot; pageJSP &quot;).forward(request, response)].
   </li>
 </ul>
 
-<p>Questo modello di progettazione MVC è chiamato modello &quot;Front Controller&quot; o modello a controller singolo. Un unico servlet gestisce tutte le richieste provenienti da tutti gli utenti.</p>
-<p>Torniamo all&#x27;architettura dell&#x27;applicazione web precedente:</p>
+<p>Questo modello di architettura (Design Pattern) MVC è denominato modello “Front Controller” o modello a controller unico. Un unico servlet gestisce tutte le richieste di tutti gli utenti.</p>
+<p>Torniamo all’architettura dell’applicazione web precedente:</p>
 <p><img src="images/100000000000039C00000162A72C5060.png" width="462" height="177" style="width:12.224cm;height:4.683cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000039C00000162A72C5060.png" /></p>
-<p>Questa architettura corrisponde alla seguente architettura a più livelli:</p>
+<p>Questa architettura corrisponde alla seguente architettura ntier:</p>
 <p><img src="images/10000000000001DE000000B47F9D7A03.png" width="239" height="90" style="width:6.324cm;height:2.381cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000001DE000000B47F9D7A03.png" /></p>
-<p>In realtà c&#x27;è un solo livello: il livello dell&#x27;interfaccia web. In linea generale, un&#x27;applicazione web MVC basata su servlet e pagine JSP avrà la seguente architettura:</p>
+<p>In realtà c’è un solo livello, quello dell’interfaccia web. In generale, un’applicazione web MVC basata su servlet e pagine JSP avrà la seguente architettura:</p>
 <p><img src="images/10000000000004740000015E370B9BE9.png" width="570" height="175" style="width:15.081cm;height:4.63cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004740000015E370B9BE9.png" /></p>
-<p>Per applicazioni semplici, questa architettura è sufficiente. Dopo aver scritto diverse applicazioni di questo tipo, ci si rende conto che i servlet di due applicazioni diverse:</p>
+<p>Per applicazioni semplici, questa architettura è sufficiente. Quando si sono scritte diverse applicazioni di questo tipo, ci si accorge che i servlet di due applicazioni diverse:</p>
 <ol>
-  <li>utilizzano lo stesso meccanismo per determinare quale metodo [doAction] eseguire per gestire l&#x27;azione richiesta dall&#x27;utente
+  <li>utilizzano lo stesso meccanismo per determinare quale metodo [doAction] debba essere eseguito per elaborare l’azione richiesta dall’utente
   </li>
-  <li>in realtà differiscono solo per il contenuto di questi metodi [doAction]
+  <li>differiscono infatti solo per il contenuto di questi metodi [doAction]
   </li>
 </ol>
 
 <p>La tentazione è quindi forte di:</p>
 <ul>
-  <li>fattorizzare l&#x27;elaborazione (1) in un servlet generico che non è a conoscenza dell&#x27;applicazione che lo utilizza
+  <li>fattorizzare l&#x27;elaborazione (1) in un servlet generico che non conosce l&#x27;applicazione che lo utilizza
   </li>
-  <li>delegare l&#x27;elaborazione (2) a classi esterne poiché il servlet generico non sa in quale applicazione viene utilizzato
+  <li>delegare l’elaborazione (2) a classi esterne, poiché la servlet generica non sa in quale applicazione viene utilizzata
   </li>
-  <li>collegare l&#x27;azione richiesta dall&#x27;utente alla classe che deve elaborarla utilizzando un file di configurazione
+  <li>collegare l’azione richiesta dall’utente alla classe che deve elaborarla tramite un file di configurazione
   </li>
 </ul>
 
-<p>Sono emersi strumenti, spesso chiamati &quot;framework&quot;, per fornire agli sviluppatori queste funzionalità. Il più antico e probabilmente il più noto di questi è <strong>Struts</strong> (http://struts.apache.org/). <strong>Jakarta Struts</strong> è un progetto <strong>della Apache Software Foundation</strong> (www.apache.org). Questo framework è descritto in (http://tahe.developpez.com/java/struts/).</p>
-<p>Il framework <strong>Spring</strong> (http://www.springframework.org/), apparso più di recente, offre funzionalità simili a quelle di Struts. Il suo utilizzo è stato descritto in diversi articoli (http://tahe.developpez.com/java/springmvc-part1/).</p>
+<p>Sono stati sviluppati degli strumenti, spesso denominati «framework», per fornire agli sviluppatori le funzionalità sopra descritte. Il più antico e probabilmente il più noto tra questi è <strong>Struts</strong> (http://struts.apache.org/). <strong>Jakarta Struts</strong> è un progetto <strong>dell’Apache Software Foundation</strong> (www.apache.org). Questo framework è descritto in (http://tahe.developpez.com/java/struts/).</p>
+<p>Apparso più di recente, il framework <strong>Spring</strong> (http://www.springframework.org/) offre funzionalità analoghe a quelle di Struts. Il suo utilizzo è stato descritto in diversi articoli (http://tahe.developpez.com/java/springmvc-part1/).</p>
 <p>Presentiamo ora un esempio di architettura MVC basata su servlet e pagine JSP.</p>
 
 

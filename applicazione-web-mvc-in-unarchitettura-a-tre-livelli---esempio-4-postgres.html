@@ -12,13 +12,13 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/it-java-web-mvc-mai-2006/applicazione-web-mvc-in-unarchitettura-a-3-livelli---esempio-4-postgres.html">
+        <link rel="canonical" href="https://stahe.github.io/it-java-web-mvc-mai-2006/applicazione-web-mvc-in-unarchitettura-a-tre-livelli---esempio-4-postgres.html">
       
       
         <link rel="prev" href="applicazione-web-mvc-in-unarchitettura-a-3-livelli---esempio-3---dbms-firebird.html">
       
       
-        <link rel="next" href="applicazione-web-mvc-in-unarchitettura-a-3-livelli---esempio-5-mysql.html">
+        <link rel="next" href="applicazione-web-mvc-in-unarchitettura-a-tre-livelli---esempio-5-mysql.html">
       
       
         
@@ -29,7 +29,7 @@
     
     
       
-        <title>18. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 4, Postgres - Nozioni di base sullo sviluppo web MVC in Java: una guida pratica</title>
+        <title>18. Applicazione web MVC in un’architettura a tre livelli – Esempio 4, Postgres - Nozioni di base sullo sviluppo web MVC in Java: una guida pratica</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#18-applicazione-web-mvc-in-unarchitettura-a-3-livelli-esempio-4-postgres" class="md-skip">
+        <a href="#18-applicazione-web-mvc-in-unarchitettura-a-tre-livelli-esempio-4-postgres" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              18. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 4, Postgres
+              18. Applicazione web MVC in un’architettura a tre livelli – Esempio 4, Postgres
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="strumenti-utilizzati-in-questo-documento.html" class="md-nav__link">
+      <a href="gli-strumenti-utilizzati-nel-documento.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Strumenti utilizzati in questo documento
+    2. Gli strumenti utilizzati nel documento
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="sviluppo-mvc-model-view-controller.html" class="md-nav__link">
+      <a href="sviluppo-mvc-modello---vista---controller.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Sviluppo MVC (Model–View–Controller)
+    4. Sviluppo MVC (Modello – Vista – Controller)
   
 
     
@@ -411,14 +413,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-1.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Applicazione Web MVC [person] – Versione 1
+    5. Applicazione web MVC [personne] – versione 1
   
 
     
@@ -438,14 +440,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-2.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-2.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Applicazione Web MVC [person] – Versione 2
+    6. Applicazione web MVC [personne] – versione 2
   
 
     
@@ -465,14 +467,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-3.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-3.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Applicazione Web MVC [person] – Versione 3
+    7. Applicazione web MVC [personne] – versione 3
   
 
     
@@ -492,14 +494,14 @@
   
   
     <li class="md-nav__item">
-      <a href="la-libreria-di-tag-jstl.html" class="md-nav__link">
+      <a href="la-libreria-dei-tag-jstl.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8. La libreria di tag JSTL
+    8. La libreria dei tag JSTL
   
 
     
@@ -519,14 +521,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-4.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-4.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    9. Applicazione Web MVC [person] – Versione 4
+    9. Applicazione web MVC [personne] – versione 4
   
 
     
@@ -546,14 +548,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-5.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-5.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Applicazione Web MVC [person] – Versione 5
+    10. Applicazione web MVC [personne] – versione 5
   
 
     
@@ -573,14 +575,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-6.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-6.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    11. Applicazione Web MVC [person] – Versione 6
+    11. Applicazione web MVC [personne] – versione 6
   
 
     
@@ -600,14 +602,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-7.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-7.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Applicazione Web MVC [person] – Versione 7
+    12. Applicazione web MVC [personne] – versione 7
   
 
     
@@ -627,14 +629,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-person---versione-8.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-personne---versione-8.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Applicazione Web MVC [person] – Versione 8
+    13. Applicazione web MVC [personne] – versione 8
   
 
     
@@ -661,7 +663,7 @@
   <span class="md-ellipsis">
     
   
-    14. Applicazione web MVC in un'architettura a 3 livelli – Esempio 1
+    14. Applicazione web MVC in un’architettura a 3 livelli – Esempio 1
   
 
     
@@ -708,14 +710,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-in-unarchitettura-a-3-livelli---esempio-2.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-in-unarchitettura-a-tre-livelli---esempio-2.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    16. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 2
+    16. Applicazione web MVC in un’architettura a tre livelli – Esempio 2
   
 
     
@@ -742,7 +744,7 @@
   <span class="md-ellipsis">
     
   
-    17. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 3 – DBMS Firebird
+    17. Applicazione web MVC in un’architettura a 3 livelli – Esempio 3 – DBMS Firebird
   
 
     
@@ -778,7 +780,7 @@
   <span class="md-ellipsis">
     
   
-    18. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 4, Postgres
+    18. Applicazione web MVC in un’architettura a tre livelli – Esempio 4, Postgres
   
 
     
@@ -789,14 +791,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="applicazione-web-mvc-in-unarchitettura-a-3-livelli---esempio-4-postgres.html" class="md-nav__link md-nav__link--active">
+      <a href="applicazione-web-mvc-in-unarchitettura-a-tre-livelli---esempio-4-postgres.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    18. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 4, Postgres
+    18. Applicazione web MVC in un’architettura a tre livelli – Esempio 4, Postgres
   
 
     
@@ -833,10 +835,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#182-il-progetto-eclipse-per-i-livelli-dao-e-service" class="md-nav__link">
+  <a href="#182-il-progetto-eclipse-dei-livelli-dao-e-service" class="md-nav__link">
     <span class="md-ellipsis">
       
-        18.2. Il progetto Eclipse per i livelli [dao] e [service]
+        18.2. Il progetto Eclipse dei livelli [dao] e [service]
       
     </span>
   </a>
@@ -855,10 +857,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#184-test-per-i-livelli-dao-e-service" class="md-nav__link">
+  <a href="#184-test-dei-livelli-dao-e-service" class="md-nav__link">
     <span class="md-ellipsis">
       
-        18.4. Test per i livelli [dao] e [service]
+        18.4. Test dei livelli [dao] e [service]
       
     </span>
   </a>
@@ -869,7 +871,7 @@
   <a href="#185-test-dellapplicazione-web" class="md-nav__link">
     <span class="md-ellipsis">
       
-        18.5. Test dell&#x27;applicazione [Web]
+        18.5. Test dell’applicazione [web]
       
     </span>
   </a>
@@ -891,14 +893,14 @@
   
   
     <li class="md-nav__item">
-      <a href="applicazione-web-mvc-in-unarchitettura-a-3-livelli---esempio-5-mysql.html" class="md-nav__link">
+      <a href="applicazione-web-mvc-in-unarchitettura-a-tre-livelli---esempio-5-mysql.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    19. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 5, MySQL
+    19. Applicazione web MVC in un'architettura a tre livelli – Esempio 5, MySQL
   
 
     
@@ -925,7 +927,7 @@
   <span class="md-ellipsis">
     
   
-    20. Applicazione Web MVC in un'architettura a 3 livelli – Esempio 6, SQL Server Express
+    20. Applicazione web MVC in un’architettura a 3 livelli – Esempio 6, SQL Server Express
   
 
     
@@ -979,7 +981,7 @@
   <span class="md-ellipsis">
     
   
-    22. Il codice dell'articolo
+    22. Il codice dell’articolo
   
 
     
@@ -1009,12 +1011,12 @@
 
 
 
-<h1 id="18-applicazione-web-mvc-in-unarchitettura-a-3-livelli-esempio-4-postgres">18. <span style="color: #365f91">Applicazione Web MVC in un&#x27;architettura a 3 livelli – Esempio 4, Postgres</span></h1>
+<h1 id="18-applicazione-web-mvc-in-unarchitettura-a-tre-livelli-esempio-4-postgres">18. <span style="color: #365f91">Applicazione web MVC in un’architettura a tre livelli – Esempio 4, Postgres</span></h1>
 <h2 id="181-il-database-postgres">18.1. <span style="color: #4f81bd">Il database Postgres</span></h2>
-<p>In questa versione, memorizzeremo l&#x27;elenco delle persone in una tabella del database Postgres 8.x [http://www.postgres.org]. Di seguito, le schermate sono state acquisite dal client EMS PostgreSQL Manager Lite [http://www.sqlmanager.net/fr/products/postgresql/manager], un client di amministrazione gratuito per il DBMS Postgres.</p>
+<p>In questa versione, installeremo l’elenco delle persone in una tabella del database Postgres 8.x [http://www.postgres.org]. Di seguito, le schermate provengono dal client EMS PostgreSQL Manager Lite [http://www.sqlmanager.net/fr/products/postgresql/manager], un client di amministrazione gratuito per Postgres.</p>
 <p>Il database si chiama [dbpersonnes]. Contiene una tabella denominata [PERSONNES]:</p>
-<p><img src="images/10000000000000DA0000019F63C2A51A.png" width="153" height="291" style="width:4.039cm;height:7.689cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000DA0000019F63C2A51A.png" /></p>
-<p>La tabella [PERSONNES] conterrà l&#x27;elenco delle persone gestite dall&#x27;applicazione web. È stata creata utilizzando le seguenti istruzioni SQL:</p>
+<p><img src="images/10000000000000DA0000019F63C2A51A.png" width="153" height="291" style="width:4.039cm;height:7.691cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000DA0000019F63C2A51A.png" /></p>
+<p>La tabella [PERSONNES] conterrà l&#x27;elenco delle persone gestite dall&#x27;applicazione web. È stata creata con i seguenti comandi SQL:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
 <span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
@@ -1041,35 +1043,35 @@
 <a id="__codelineno-0-12" name="__codelineno-0-12"></a><span class="w">  </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="ss">&quot;PERSONNES_chk_PRENOM&quot;</span><span class="w"> </span><span class="k">CHECK</span><span class="w"> </span><span class="p">((</span><span class="ss">&quot;PRENOM&quot;</span><span class="p">)::</span><span class="nb">text</span><span class="w"> </span><span class="o">&lt;&gt;</span><span class="w"> </span><span class="s1">&#39;&#39;</span><span class="p">::</span><span class="nb">text</span><span class="p">)</span>
 <a id="__codelineno-0-13" name="__codelineno-0-13"></a><span class="p">)</span><span class="w"> </span><span class="k">WITH</span><span class="w"> </span><span class="k">OIDS</span><span class="p">;</span>
 </code></pre></div></td></tr></table></div>
-<p>Non ci soffermeremo su questa tabella, che è analoga alla tabella [PERSONNES] di Firebird discussa in precedenza. Si noti, tuttavia, che i nomi delle colonne e delle tabelle sono racchiusi tra virgolette. Inoltre, questi nomi distinguono tra maiuscole e minuscole. È possibile che questo comportamento in Postgres 8.x sia configurabile. Non ho approfondito ulteriormente la questione.</p>
+<p>Non ci soffermiamo su questa tabella, che è analoga alla tabella [PERSONNES] di tipo Firebird esaminata in precedenza. Si noti tuttavia che i nomi delle colonne e delle tabelle sono racchiusi tra virgolette. Inoltre, tali nomi distinguono tra maiuscole e minuscole. È possibile che questa modalità di funzionamento di Postgres 8.x sia configurabile. Non ho approfondito la questione.</p>
 <p>La tabella [PERSONNES] potrebbe avere il seguente contenuto:</p>
-<p><img src="images/1000000000000270000000B1BB534938.png" width="437" height="124" style="width:11.561cm;height:3.279cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000270000000B1BB534938.png" /></p>
-<p>Oltre alla tabella [PERSONNES], il database [dbpersonnes] contiene un oggetto chiamato sequenza denominato [SEQ_ID]. Questo generatore produce numeri interi successivi che useremo per popolare la chiave primaria [ID] della classe [PERSONNES]. Facciamo un esempio per illustrare come funziona:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/10000000000005660000021F4FC241D7.png" width="680" height="267" style="display:inline-block; margin:4px;width:17.997cm;height:7.071cm;" class="odt-zoomable" data-zoom-src="images/10000000000005660000021F4FC241D7.png" /></td></tr></table>
+<p><img src="images/1000000000000270000000B1BB534938.png" width="437" height="124" style="width:11.561cm;height:3.281cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000270000000B1BB534938.png" /></p>
+<p>Oltre alla tabella [PERSONNES], il database [dbpersonnes] contiene un oggetto denominato «sequenza» e denominato [SEQ_ID]. Questo generatore produce numeri interi consecutivi che useremo per assegnare un valore alla chiave primaria [ID] della classe [PERSONNES]. Facciamo un esempio per illustrarne il funzionamento:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/10000000000005660000021F4FC241D7.png" width="680" height="267" style="display:inline-block; margin:4px;width:17.997cm;height:7.071cm;" class="odt-zoomable" data-zoom-src="images/10000000000005660000021F4FC241D7.png" /></td></tr></table>
 
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000054A000001228A337DE1.png" width="677" height="145" style="display:inline-block; margin:4px;width:17.912cm;height:3.836cm;" class="odt-zoomable" data-zoom-src="images/100000000000054A000001228A337DE1.png" /></td></tr></table>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000054A000001228A337DE1.png" width="677" height="145" style="display:inline-block; margin:4px;width:17.912cm;height:3.836cm;" class="odt-zoomable" data-zoom-src="images/100000000000054A000001228A337DE1.png" /></td></tr></table>
 
-<p>Possiamo vedere che il [Valore successivo] della sequenza [SEQ_ID] è cambiato (fare doppio clic su di esso + F5 per aggiornare):</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000016C000000C5B42EEE20.png" width="255" height="138" style="display:inline-block; margin:4px;width:6.74cm;height:3.648cm;" class="odt-zoomable" data-zoom-src="images/100000000000016C000000C5B42EEE20.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;">&nbsp;</td></tr></table>
+<p>Si può notare che il valore [Next value] della sequenza [SEQ_ID] è cambiato (fare doppio clic su di esso + F5 per aggiornare):</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000016C000000C5B42EEE20.png" width="255" height="138" style="display:inline-block; margin:4px;width:6.74cm;height:3.649cm;" class="odt-zoomable" data-zoom-src="images/100000000000016C000000C5B42EEE20.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;">&nbsp;</td></tr></table>
 
-<p>L&#x27;istruzione SQL </p>
+<p>L&#x27;ordine SQL </p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="k">SELECT</span><span class="w"> </span><span class="n">nextval</span><span class="p">(</span><span class="s1">&#39;&quot;SEQ_ID&quot;&#39;</span><span class="p">)</span>
 </code></pre></div>
-<p>ci permette quindi di recuperare il valore successivo nella sequenza [SEQ_ID]. La useremo nel file [people-postgres.xml], che contiene le istruzioni SQL eseguite sul DBMS.</p>
-<h2 id="182-il-progetto-eclipse-per-i-livelli-dao-e-service">18.2. <span style="color: #4f81bd">Il progetto Eclipse per i livelli [dao] e [service]</span></h2>
+<p>consente quindi di ottenere il seguente valore della sequenza [SEQ_ID]. Lo useremo nel file [personnes-postgres.xml] che raggruppa i comandi SQL emessi sul SGBD.</p>
+<h2 id="182-il-progetto-eclipse-dei-livelli-dao-e-service">18.2. <span style="color: #4f81bd">Il progetto Eclipse dei livelli [dao] e [service]</span></h2>
 <p>Per sviluppare i livelli [dao] e [service] della nostra applicazione con il database Postgres 8.x, utilizzeremo il seguente progetto Eclipse [spring-mvc-39]:</p>
-<p><img src="images/10000000000000E000000063258DEAF4.png" width="158" height="70" style="width:4.17cm;height:1.843cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E000000063258DEAF4.png" /></p>
+<p><img src="images/10000000000000E000000063258DEAF4.png" width="158" height="69" style="width:4.17cm;height:1.829cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E000000063258DEAF4.png" /></p>
 <p>Il progetto è un semplice progetto Java, non un progetto web Tomcat.</p>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
 <p>Cartella [src]</p>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
-<p>Questa cartella contiene il codice sorgente per i livelli [dao] e [service]:</p>
-<p><img src="images/100000000000011300000160906459E0.png" width="193" height="247" style="width:5.11cm;height:6.541cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011300000160906459E0.png" /></p>
-<p>Tutti i file con [postgres] nel nome potrebbero essere stati modificati o meno rispetto alla versione Firebird. Di seguito descriviamo i file modificati.</p>
+<p>Questa cartella contiene i codici sorgente dei livelli [dao] e [service]:</p>
+<p><img src="images/100000000000011300000160906459E0.png" width="193" height="246" style="width:5.11cm;height:6.519cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011300000160906459E0.png" /></p>
+<p>Tutti i file che contengono [postgres] nel nome potrebbero aver subito o meno una modifica rispetto alla versione Firebird. Di seguito descriviamo i file modificati.</p>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
 <p>Cartella [database]</p>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
-<p>Questa cartella contiene lo script per la creazione del database Postgres per gli utenti:</p>
+<p>Questa cartella contiene lo script per la creazione del database Postgres delle persone:</p>
 <p><img src="images/1000000000000093000000214220834E.png" width="103" height="23" style="width:2.72cm;height:0.61cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000093000000214220834E.png" /></p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-2-1"> 1</a></span>
 <span class="normal"><a href="#__codelineno-2-2"> 2</a></span>
@@ -1125,17 +1127,17 @@
 <span class="normal"><a href="#__codelineno-2-52">52</a></span>
 <span class="normal"><a href="#__codelineno-2-53">53</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1"></a><span class="c1">-- EMS PostgreSQL Manager Lite 3.1.0.1</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2"></a><span class="c1">-- ---------------------------------------</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="c1">-- Host : localhost</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="c1">-- Database : dbpersonnes</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3"></a><span class="c1">-- Host      : localhost</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4"></a><span class="c1">-- Database: dbpersonnes</span>
 <a id="__codelineno-2-5" name="__codelineno-2-5"></a>
 <a id="__codelineno-2-6" name="__codelineno-2-6"></a>
 <a id="__codelineno-2-7" name="__codelineno-2-7"></a>
 <a id="__codelineno-2-8" name="__codelineno-2-8"></a><span class="c1">--</span>
-<a id="__codelineno-2-9" name="__codelineno-2-9"></a><span class="c1">-- Definition for function plpgsql_call_handler (OID = 17230) : </span>
+<a id="__codelineno-2-9" name="__codelineno-2-9"></a><span class="c1">-- Definizione della funzione plpgsql_call_handler (OID = 17230): </span>
 <a id="__codelineno-2-10" name="__codelineno-2-10"></a><span class="c1">--</span>
 <a id="__codelineno-2-11" name="__codelineno-2-11"></a><span class="p">...</span>
 <a id="__codelineno-2-12" name="__codelineno-2-12"></a><span class="c1">--</span>
-<a id="__codelineno-2-13" name="__codelineno-2-13"></a><span class="c1">-- Structure for table PERSONNES (OID = 17254) : </span>
+<a id="__codelineno-2-13" name="__codelineno-2-13"></a><span class="c1">-- Struttura della tabella PERSONNES (OID = 17254): </span>
 <a id="__codelineno-2-14" name="__codelineno-2-14"></a><span class="c1">--</span>
 <a id="__codelineno-2-15" name="__codelineno-2-15"></a><span class="k">CREATE</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="ss">&quot;PERSONNES&quot;</span><span class="w"> </span><span class="p">(</span>
 <a id="__codelineno-2-16" name="__codelineno-2-16"></a><span class="w">    </span><span class="ss">&quot;ID&quot;</span><span class="w"> </span><span class="nb">integer</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="k">NULL</span><span class="p">,</span>
@@ -1150,7 +1152,7 @@
 <a id="__codelineno-2-25" name="__codelineno-2-25"></a><span class="w">    </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="ss">&quot;PERSONNES_chk_PRENOM&quot;</span><span class="w"> </span><span class="k">CHECK</span><span class="w"> </span><span class="p">(((</span><span class="ss">&quot;PRENOM&quot;</span><span class="p">)::</span><span class="nb">text</span><span class="w"> </span><span class="o">&lt;&gt;</span><span class="w"> </span><span class="s1">&#39;&#39;</span><span class="p">::</span><span class="nb">text</span><span class="p">))</span>
 <a id="__codelineno-2-26" name="__codelineno-2-26"></a><span class="p">);</span>
 <a id="__codelineno-2-27" name="__codelineno-2-27"></a><span class="c1">--</span>
-<a id="__codelineno-2-28" name="__codelineno-2-28"></a><span class="c1">-- Definition for sequence SEQ_ID (OID = 17261) : </span>
+<a id="__codelineno-2-28" name="__codelineno-2-28"></a><span class="c1">-- Definizione per la sequenza SEQ_ID (OID = 17261): </span>
 <a id="__codelineno-2-29" name="__codelineno-2-29"></a><span class="c1">--</span>
 <a id="__codelineno-2-30" name="__codelineno-2-30"></a><span class="k">CREATE</span><span class="w"> </span><span class="n">SEQUENCE</span><span class="w"> </span><span class="ss">&quot;SEQ_ID&quot;</span>
 <a id="__codelineno-2-31" name="__codelineno-2-31"></a><span class="w">    </span><span class="k">INCREMENT</span><span class="w"> </span><span class="k">BY</span><span class="w"> </span><span class="mi">1</span>
@@ -1158,32 +1160,32 @@
 <a id="__codelineno-2-33" name="__codelineno-2-33"></a><span class="w">    </span><span class="k">NO</span><span class="w"> </span><span class="k">MINVALUE</span>
 <a id="__codelineno-2-34" name="__codelineno-2-34"></a><span class="w">    </span><span class="k">CACHE</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
 <a id="__codelineno-2-35" name="__codelineno-2-35"></a><span class="c1">--</span>
-<a id="__codelineno-2-36" name="__codelineno-2-36"></a><span class="c1">-- Data for blobs (OID = 17254) (LIMIT 0,3)</span>
+<a id="__codelineno-2-36" name="__codelineno-2-36"></a><span class="c1">-- Dati per i blob (OID = 17254) (LIMIT 0,3)</span>
 <a id="__codelineno-2-37" name="__codelineno-2-37"></a><span class="c1">--</span>
 <a id="__codelineno-2-38" name="__codelineno-2-38"></a><span class="k">INSERT</span><span class="w"> </span><span class="k">INTO</span><span class="w"> </span><span class="ss">&quot;PERSONNES&quot;</span><span class="w"> </span><span class="p">(</span><span class="ss">&quot;ID&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;VERSION&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;NOM&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;PRENOM&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;DATENAISSANCE&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;MARIE&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;NBENFANTS&quot;</span><span class="p">)</span><span class="w"> </span><span class="k">VALUES</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;Major&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;Joachim&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;1984-11-13&#39;</span><span class="p">,</span><span class="w"> </span><span class="k">true</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">);</span>
 <a id="__codelineno-2-39" name="__codelineno-2-39"></a><span class="k">INSERT</span><span class="w"> </span><span class="k">INTO</span><span class="w"> </span><span class="ss">&quot;PERSONNES&quot;</span><span class="w"> </span><span class="p">(</span><span class="ss">&quot;ID&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;VERSION&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;NOM&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;PRENOM&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;DATENAISSANCE&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;MARIE&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;NBENFANTS&quot;</span><span class="p">)</span><span class="w"> </span><span class="k">VALUES</span><span class="w"> </span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;Humbort&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;Mélanie&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;1985-01-12&#39;</span><span class="p">,</span><span class="w"> </span><span class="k">false</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
 <a id="__codelineno-2-40" name="__codelineno-2-40"></a><span class="k">INSERT</span><span class="w"> </span><span class="k">INTO</span><span class="w"> </span><span class="ss">&quot;PERSONNES&quot;</span><span class="w"> </span><span class="p">(</span><span class="ss">&quot;ID&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;VERSION&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;NOM&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;PRENOM&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;DATENAISSANCE&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;MARIE&quot;</span><span class="p">,</span><span class="w"> </span><span class="ss">&quot;NBENFANTS&quot;</span><span class="p">)</span><span class="w"> </span><span class="k">VALUES</span><span class="w"> </span><span class="p">(</span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;Lemarchand&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;Charles&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;1986-01-01&#39;</span><span class="p">,</span><span class="w"> </span><span class="k">false</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
 <a id="__codelineno-2-41" name="__codelineno-2-41"></a><span class="c1">--</span>
-<a id="__codelineno-2-42" name="__codelineno-2-42"></a><span class="c1">-- Definition for index PERSONNES_pkey (OID = 17256) : </span>
+<a id="__codelineno-2-42" name="__codelineno-2-42"></a><span class="c1">-- Definizione per l&#39;indice PERSONNES_pkey (OID = 17256): </span>
 <a id="__codelineno-2-43" name="__codelineno-2-43"></a><span class="c1">--</span>
 <a id="__codelineno-2-44" name="__codelineno-2-44"></a><span class="k">ALTER</span><span class="w"> </span><span class="k">TABLE</span><span class="w"> </span><span class="k">ONLY</span><span class="w"> </span><span class="ss">&quot;PERSONNES&quot;</span>
 <a id="__codelineno-2-45" name="__codelineno-2-45"></a><span class="w">    </span><span class="k">ADD</span><span class="w"> </span><span class="k">CONSTRAINT</span><span class="w"> </span><span class="ss">&quot;PERSONNES_pkey&quot;</span><span class="w"> </span><span class="k">PRIMARY</span><span class="w"> </span><span class="k">KEY</span><span class="w"> </span><span class="p">(</span><span class="ss">&quot;ID&quot;</span><span class="p">);</span>
 <a id="__codelineno-2-46" name="__codelineno-2-46"></a><span class="c1">--</span>
-<a id="__codelineno-2-47" name="__codelineno-2-47"></a><span class="c1">-- Data for sequence public.&quot;SEQ_ID&quot; (OID = 17261)</span>
+<a id="__codelineno-2-47" name="__codelineno-2-47"></a><span class="c1">-- Dati per la sequenza pubblica &quot;SEQ_ID&quot; (OID = 17261)</span>
 <a id="__codelineno-2-48" name="__codelineno-2-48"></a><span class="c1">--</span>
 <a id="__codelineno-2-49" name="__codelineno-2-49"></a><span class="k">SELECT</span><span class="w"> </span><span class="n">pg_catalog</span><span class="p">.</span><span class="n">setval</span><span class="p">(</span><span class="s1">&#39;&quot;SEQ_ID&quot;&#39;</span><span class="p">,</span><span class="w"> </span><span class="mi">37</span><span class="p">,</span><span class="w"> </span><span class="k">true</span><span class="p">);</span>
 <a id="__codelineno-2-50" name="__codelineno-2-50"></a><span class="c1">--</span>
-<a id="__codelineno-2-51" name="__codelineno-2-51"></a><span class="c1">-- Comments</span>
+<a id="__codelineno-2-51" name="__codelineno-2-51"></a><span class="c1">-- Commenti</span>
 <a id="__codelineno-2-52" name="__codelineno-2-52"></a><span class="c1">--</span>
 <a id="__codelineno-2-53" name="__codelineno-2-53"></a><span class="k">COMMENT</span><span class="w"> </span><span class="k">ON</span><span class="w"> </span><span class="k">SCHEMA</span><span class="w"> </span><span class="k">public</span><span class="w"> </span><span class="k">IS</span><span class="w"> </span><span class="s1">&#39;Standard public schema&#39;</span><span class="p">;</span>
 </code></pre></div></td></tr></table></div>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="top" />
-<p>cartella [lib]</p>
+<p>Cartella [lib]</p>
 <hr style="border:0; border-top:0.99pt solid #000000; margin:0.75em 0;" data-odt-border="bottom" />
-<p>Questa cartella contiene gli archivi richiesti dall&#x27;applicazione:</p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000015300000185C0C8F66D.png" width="170" height="195" style="display:inline-block; margin:4px;width:4.486cm;height:5.149cm;" class="odt-zoomable" data-zoom-src="images/100000000000015300000185C0C8F66D.png" /></td></tr></table>
+<p>Questa cartella contiene gli archivi necessari all&#x27;applicazione:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000015300000185C0C8F66D.png" width="170" height="195" style="display:inline-block; margin:4px;width:4.486cm;height:5.147cm;" class="odt-zoomable" data-zoom-src="images/100000000000015300000185C0C8F66D.png" /></td></tr></table>
 
-<p>Si noti la presenza del driver JDBC del DBMS Postgres 8.x. Tutti questi file fanno parte del <em>classpath</em> del progetto Eclipse.</p>
+<p>Da notare la presenza del driver JDBC per Postgres 8.x (SGBD). Tutti questi file fanno parte del progetto Eclipse (<em>Classpath</em>).</p>
 <h2 id="183-il-livello-dao">18.3. <span style="color: #4f81bd">Il livello [dao]</span></h2>
 <p>Il livello [dao] è il seguente:</p>
 <p><img src="images/100000000000011900000141946563BC.png" width="197" height="225" style="width:5.2cm;height:5.941cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000011900000141946563BC.png" /></p>
@@ -1191,19 +1193,19 @@
 <p>Il file di mappatura [personne-postgres.xml] è il seguente:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000e1">&lt;?xml</span><span style="color:#000000"> </span><span style="color:#0000e1">version=</span><span style="color:#000080">&quot;1.0&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">encoding=</span><span style="color:#000080">&quot;UTF-8&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">?&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000e1">&lt;!DOCTYPE</span><span style="color:#000000"> </span><span style="color:#0000e1">sqlMap</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000e1">PUBLIC</span><span style="color:#000000"> </span><span style="color:#000080">&quot;-//iBATIS.com//DTD SQL Map 2.0//EN&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#000080">&quot;http://www.ibatis.com/dtd/sql-map-2.dtd&quot;</span><span style="color:#0000e1">&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- warning - Postgresql 8 requires exact spelling of column names</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&lt;!-- Attenzione: PostgreSQL 8 richiede l&#x27;ortografia esatta dei nomi delle colonne</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">     </span><span style="color:#228820">et</span><span style="color:#000000"> </span><span style="color:#228820">des</span><span style="color:#000000"> </span><span style="color:#228820">tables</span><span style="color:#000000"> </span><span style="color:#228820">ainsi</span><span style="color:#000000"> </span><span style="color:#228820">que</span><span style="color:#000000"> </span><span style="color:#228820">des</span><span style="color:#000000"> </span><span style="color:#228820">guillemets</span><span style="color:#000000"> </span><span style="color:#228820">autour</span><span style="color:#000000"> </span><span style="color:#228820">de</span><span style="color:#000000"> </span><span style="color:#228820">ces</span><span style="color:#000000"> </span><span style="color:#228820">noms</span><span style="color:#000000"> </span><span style="color:#228820">--&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000e1">&lt;sqlMap&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">&lt;!-- alias class [Person] --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">&lt;!-- alias classe [Personne] --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">&lt;typeAlias</span><span style="color:#000000"> </span><span style="color:#0000e1">alias=</span><span style="color:#000080">&quot;Personne.classe&quot;</span><span style="color:#000000"> </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000e1">type=</span><span style="color:#000080">&quot;istia.st.mvc.personnes.entites.Personne&quot;</span><span style="color:#0000e1">/&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">&lt;!-- mapping table [PERSONNES] - object [Person] --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">&lt;!-- tabella di mappatura [PERSONNES] - oggetto [Personne] --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">&lt;resultMap</span><span style="color:#000000"> </span><span style="color:#0000e1">id=</span><span style="color:#000080">&quot;Personne.map&quot;</span><span style="color:#000000"> </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000e1">class=</span><span style="color:#000080">&quot;istia.st.mvc.personnes.entites.Personne&quot;</span><span style="color:#0000e1">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000e1">&lt;result</span><span style="color:#000000"> </span><span style="color:#0000e1">property=</span><span style="color:#000080">&quot;id&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">column=</span><span style="color:#000080">&quot;ID&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">/&gt;</span></span></span>
@@ -1214,57 +1216,57 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000e1">&lt;result</span><span style="color:#000000"> </span><span style="color:#0000e1">property=</span><span style="color:#000080">&quot;marie&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">column=</span><span style="color:#000080">&quot;MARIE&quot;</span><span style="color:#0000e1">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000e1">&lt;result</span><span style="color:#000000"> </span><span style="color:#0000e1">property=</span><span style="color:#000080">&quot;nbEnfants&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">column=</span><span style="color:#000080">&quot;NBENFANTS&quot;</span><span style="color:#0000e1">/&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">&lt;/resultMap&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">&lt;!-- list of all persons --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">&lt;!-- elenco di tutte le persone --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">&lt;select</span><span style="color:#000000"> </span><span style="color:#0000e1">id=</span><span style="color:#000080">&quot;Personne.getAll&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">resultMap=</span><span style="color:#000080">&quot;Personne.map&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">&gt;</span><span style="color:#000000"> select &quot;ID&quot;, </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            &quot;VERSION&quot;, &quot;NOM&quot;, &quot;PRENOM&quot;, &quot;DATENAISSANCE&quot;, &quot;MARIE&quot;, &quot;NBENFANTS&quot; FROM </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            &quot;PERSONNES&quot;</span><span style="color:#0000e1">&lt;/select&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">&lt;!-- get a specific person --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">&lt;!-- recupera una persona specifica --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">&lt;select</span><span style="color:#000000"> </span><span style="color:#0000e1">id=</span><span style="color:#000080">&quot;Personne.getOne&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">resultMap=</span><span style="color:#000080">&quot;Personne.map&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">&gt;</span><span style="color:#000000">select &quot;ID&quot;, </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            &quot;VERSION&quot;, &quot;NOM&quot;, &quot;PRENOM&quot;, &quot;DATENAISSANCE&quot;, &quot;MARIE&quot;, &quot;NBENFANTS&quot; FROM </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            &quot;PERSONNES&quot; WHERE &quot;ID&quot;=#value#</span><span style="color:#0000e1">&lt;/select&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">&lt;!-- add a person --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &quot;PERSONNES&quot; WHERE &quot;ID&quot;=#valore#&lt;/select&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">&lt;!-- aggiungere una persona --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">&lt;insert</span><span style="color:#000000"> </span><span style="color:#0000e1">id=</span><span style="color:#000080">&quot;Personne.insertOne&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">parameterClass=</span><span style="color:#000080">&quot;Personne.classe&quot;</span><span style="color:#0000e1">&gt;</span><span style="color:#000000"> </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000e1">&lt;selectKey</span><span style="color:#000000"> </span><span style="color:#0000e1">keyProperty=</span><span style="color:#000080">&quot;id&quot;</span><span style="color:#0000e1">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">                SELECT nextval(&#x27;&quot;SEQ_ID&quot;&#x27;) as value</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000e1">&lt;/selectKey&gt;</span><span style="color:#000000"> </span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            insert into &quot;PERSONNES&quot;(&quot;ID&quot;, &quot;VERSION&quot;, </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            &quot;NOM&quot;, &quot;PRENOM&quot;, &quot;DATENAISSANCE&quot;, &quot;MARIE&quot;, &quot;NBENFANTS&quot;) VALUES(#id#, </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            #version#, #nom#, #prenom#, #dateNaissance#, #marie#, #nbEnfants#) </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">             #versione#, #cognome#, #nome#, #dateNaissance#, #maria#, #nbEnfants#) </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000e1">&lt;/insert&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">&lt;!-- update a person --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">&lt;!-- aggiornare una persona --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">&lt;update</span><span style="color:#000000"> </span><span style="color:#0000e1">id=</span><span style="color:#000080">&quot;Personne.updateOne&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">parameterClass=</span><span style="color:#000080">&quot;Personne.classe&quot;</span><span style="color:#0000e1">&gt;</span><span style="color:#000000"> update </span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">            &quot;PERSONNES&quot; set &quot;VERSION&quot;=#version#+1, &quot;NOM&quot;=#nom#, &quot;PRENOM&quot;=#prenom#, </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &quot;PERSONNES&quot; set &quot;VERSION&quot;=#versione#+1, &quot;NOM&quot;=#cognome#, &quot;PRENOM&quot;=#nome#, </span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">            &quot;DATENAISSANCE&quot;=#dateNaissance#, &quot;MARIE&quot;=#marie#, &quot;NBENFANTS&quot;=#nbEnfants# </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            WHERE &quot;ID&quot;=#id# and &quot;VERSION&quot;=#version#</span><span style="color:#0000e1">&lt;/update&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">&lt;!-- delete a person --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            WHERE &quot;ID&quot;=#id# e &quot;VERSION&quot;=#versione#&lt;/aggiornamento&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">        <span style="color:#000000">&lt;!-- eliminare una persona --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">&lt;delete</span><span style="color:#000000"> </span><span style="color:#0000e1">id=</span><span style="color:#000080">&quot;Personne.deleteOne&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">parameterClass=</span><span style="color:#000080">&quot;int&quot;</span><span style="color:#0000e1">&gt;</span><span style="color:#000000"> delete FROM </span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            &quot;PERSONNES&quot; WHERE &quot;ID&quot;=#value# </span><span style="color:#0000e1">&lt;/delete&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">            &quot;PERSONNES&quot; WHERE &quot;ID&quot;=#valore# &lt;/delete&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000e1">&lt;/sqlMap&gt;</span></span></span>
 </code></pre></div>
 
-<p>Questo è lo stesso contenuto di [people-firebird.xml] con le seguenti piccole differenze:</p>
+<p>Il contenuto è identico a quello di [personnes-firebird.xml], salvo le seguenti differenze:</p>
 <ul>
   <li><span style="color: #000000">i nomi delle colonne e delle tabelle sono racchiusi tra virgolette e distinguono tra maiuscole e minuscole</span>
   </li>
-  <li><span style="color: #000000">l&#x27;istruzione SQL &quot;Person.insertOne&quot; è stata modificata nelle righe 34–41. Il modo in cui viene generata la chiave primaria con Postgres differisce da quello utilizzato con Firebird:</span>
+  <li><span style="color: #000000">l’ordine SQL &quot; Personne.insertOne &quot; è cambiato nelle righe 34-41. Il modo di generare la chiave primaria con Postgres è diverso da quello utilizzato con Firebird:</span>
     <ul>
-      <li><span style="color: #000000">riga 36: l&#x27;istruzione SQL [SELECT nextval(&#x27;&quot;SEQ_ID&quot;&#x27;)] fornisce la chiave primaria. La sintassi [as value] è obbligatoria. [value] rappresenta la chiave ottenuta. Questo valore verrà assegnato al campo dell&#x27;oggetto [Person] designato dall&#x27;attributo [keyProperty] (riga 35), in questo caso il campo [id].</span>
+      <li><span style="color: #000000">riga 36: l’ordine SQL [SELECT nextval(&#x27;&quot;SEQ_ID&quot;&#x27;)] fornisce la chiave primaria. La sintassi [as value] è obbligatoria. [value] rappresenta la chiave ottenuta. Questo valore verrà assegnato al campo dell’oggetto [Personne] indicato dall’attributo [keyProperty] (riga 35), in questo caso il campo [id].</span>
       </li>
-      <li><span style="color: #000000">Le istruzioni SQL all&#x27;interno del tag &lt;insert&gt; vengono eseguite nell&#x27;ordine in cui appaiono. Pertanto, il SELECT viene eseguito prima dell&#x27;INSERT. Al momento dell&#x27;operazione di inserimento, il campo [id] dell&#x27;oggetto [Person] sarà stato aggiornato dall&#x27;istruzione SQL SELECT.</span>
+      <li><span style="color: #000000">I comandi SQL contenuti nel tag &lt;insert&gt; vengono eseguiti nell&#x27;ordine in cui vengono incontrati. Pertanto, il comando SELECT viene eseguito prima del comando INSERT. Al momento dell’operazione di inserimento, il campo [id] dell’oggetto [Personne] sarà quindi stato aggiornato dal comando SQL SELECT.</span>
       </li>
-      <li><span style="color: #000000">Righe 38–40: inserimento dell&#x27;oggetto [Person]</span>
+      <li><span style="color: #000000">righe 38-40: inserimento dell’oggetto [Personne]</span>
       </li>
     </ul>
   </li>
 </ul>
 
-<p><span style="color: #000000">La classe di implementazione [DaoImplCommon] del livello [dao] è quella studiata nella versione [Firebird].</span></p>
-<p><span style="color: #000000">La configurazione del livello [dao] è stata adattata al DBMS [Postgres]. Pertanto, il file di configurazione [spring-config-test-dao-postgres.xml] è il seguente:</span></p>
+<p><span style="color: #000000">La classe di implementazione [DaoImplCommon] del livello [dao] è quella analizzata nella versione [Firebird].</span></p>
+<p><span style="color: #000000">La configurazione del livello [dao] è stata adattata a SGBD e [Postgres]. Pertanto, il file di configurazione [spring-config-test-dao-postgres.xml] è il seguente:</span></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-xml">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000e1">&lt;?xml</span> <span style="color:#0000e1">version=</span><span style="color:#000080">&quot;1.0&quot;</span> <span style="color:#0000e1">encoding=</span><span style="color:#000080">&quot;ISO_8859-1&quot;</span><span style="color:#0000e1">?&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000e1">&lt;!DOCTYPE</span><span style="color:#000000"> </span><span style="color:#0000e1">beans</span><span style="color:#000000"> </span><span style="color:#0000e1">SYSTEM</span><span style="color:#000000"> </span><span style="color:#000080">&quot;http://www.springframework.org/dtd/spring-beans.dtd&quot;</span><span style="color:#0000e1">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">&lt;beans&gt;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- data source DBCP --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- la fonte dei dati DBCP --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000e1">&lt;bean</span><span style="color:#000000"> </span><span style="color:#0000e1">id=</span><span style="color:#000080">&quot;dataSource&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">class=</span><span style="color:#000080">&quot;org.apache.commons.dbcp.BasicDataSource&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">destroy-method=</span><span style="color:#000080">&quot;close&quot;</span><span style="color:#0000e1">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">&lt;property</span><span style="color:#000000"> </span><span style="color:#0000e1">name=</span><span style="color:#000080">&quot;driverClassName&quot;</span><span style="color:#0000e1">&gt;</span></span></span>
@@ -1290,7 +1292,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000e1">&lt;value&gt;</span><span style="color:#000000">classpath:sql-map-config-postgres.xml</span><span style="color:#0000e1">&lt;/value&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">&lt;/property&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000e1">&lt;/bean&gt;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- the [dao] layer access classes --&gt;</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">    <span style="color:#000000">&lt;!-- le classi di accesso al livello [dao] --&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    </span><span style="color:#0000e1">&lt;bean</span><span style="color:#000000"> </span><span style="color:#0000e1">id=</span><span style="color:#000080">&quot;dao&quot;</span><span style="color:#000000"> </span><span style="color:#0000e1">class=</span><span style="color:#000080">&quot;istia.st.mvc.personnes.dao.DaoImplCommon&quot;</span><span style="color:#0000e1">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">        </span><span style="color:#0000e1">&lt;property</span><span style="color:#000000"> </span><span style="color:#0000e1">name=</span><span style="color:#000080">&quot;sqlMapClient&quot;</span><span style="color:#0000e1">&gt;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">            </span><span style="color:#0000e1">&lt;ref</span><span style="color:#000000"> </span><span style="color:#0000e1">local=</span><span style="color:#000080">&quot;sqlMapClient&quot;</span><span style="color:#0000e1">/&gt;</span></span></span>
@@ -1300,34 +1302,34 @@
 </code></pre></div>
 
 <ul>
-  <li><span style="color: #000000">righe 5–19: il bean [dataSource] ora fa riferimento al database [Postgres] [dbpersonnes], il cui amministratore è [postgres] con la password [postgres]. Il lettore dovrebbe modificare questa configurazione in base al proprio ambiente.</span>
+  <li><span style="color: #000000">righe 5-19: il bean [dataSource] ora fa riferimento al database [Postgres] [dbpersonnes], il cui amministratore è [postgres] con la password [postgres]. Il lettore dovrà modificare questa configurazione in base al proprio ambiente.</span>
   </li>
-  <li><span style="color: #000000">riga 31: la classe [DaoImplCommon] è la classe di implementazione per il livello [dao]</span>
+  <li><span style="color: #000000">riga 31: la classe [DaoImplCommon] è la classe di implementazione del livello [dao]</span>
   </li>
 </ul>
 
-<p><span style="color: #000000">Una volta apportate queste modifiche, possiamo passare ai test.</span></p>
-<h2 id="184-test-per-i-livelli-dao-e-service">18.4. <span style="color: #4f81bd">Test per i livelli [dao] e [service]</span></h2>
-<p><span style="color: #000000">I test per i livelli [dao] e [service] sono gli stessi della versione [Firebird]. Avviamo il DBMS Postgres e poi eseguiamo i test di Eclipse. I risultati ottenuti sono i seguenti:</span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/1000000000000559000001B78BDBCE03.png" width="680" height="218" style="display:inline-block; margin:4px;width:17.997cm;height:5.771cm;" class="odt-zoomable" data-zoom-src="images/1000000000000559000001B78BDBCE03.png" /></td></tr></table>
+<p><span style="color: #000000">Una volta apportate queste modifiche, si può procedere ai test.</span></p>
+<h2 id="184-test-dei-livelli-dao-e-service">18.4. <span style="color: #4f81bd">Test dei livelli [dao] e [service]</span></h2>
+<p><span style="color: #000000">I test dei livelli [dao] e [service] sono gli stessi della versione [Firebird]. Avviamo SGBD Postgres e poi i test di Eclipse. I risultati ottenuti sono i seguenti:</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/1000000000000559000001B78BDBCE03.png" width="680" height="218" style="display:inline-block; margin:4px;width:17.997cm;height:5.771cm;" class="odt-zoomable" data-zoom-src="images/1000000000000559000001B78BDBCE03.png" /></td></tr></table>
 
-<p><span style="color: #000000">Possiamo vedere che i test sono stati superati con successo con l&#x27;implementazione [DaoImplCommon]. Non sarà necessario derivare questa classe come abbiamo dovuto fare con il DBMS [Firebird].</span></p>
-<h2 id="185-test-dellapplicazione-web">18.5. <span style="color: #4f81bd">Test dell&#x27;applicazione [Web]</span></h2>
-<p><span style="color: #000000">Per testare l&#x27;applicazione web con il DBMS [Postgres], creiamo un progetto Eclipse [mvc-personnes-04B] in modo analogo a quello utilizzato per creare il progetto [mvc-personnes-03B] con il database Firebird (vedere </span>la Sezione<a href="#web-firebird"><u><span style="color: #0563c1"> 17.7</span></u></a><span style="color: #000000">). Tuttavia, non è necessario ricreare gli archivi [personnes-dao.jar] e [personnes-service.jar]. Infatti, non abbiamo modificato alcuna classe rispetto al progetto [mvc-personnes-03B]. L&#x27;archivio [personnes-dao.jar] contiene semplicemente la classe [DaoImplFirebird], che non è più necessaria.</span></p>
-<p><img src="images/10000000000000E4000001816C62BA8F.png" width="159" height="269" style="width:4.219cm;height:7.124cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E4000001816C62BA8F.png" /></p>
-<p><span style="color: #000000">Distribuiamo il progetto web [mvc-personnes-04B] all&#x27;interno di Tomcat:</span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000015B00000090D83F7489.png" width="244" height="101" style="display:inline-block; margin:4px;width:6.451cm;height:2.678cm;" class="odt-zoomable" data-zoom-src="images/100000000000015B00000090D83F7489.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000013100000059298FC360.png" width="214" height="62" style="display:inline-block; margin:4px;width:5.65cm;height:1.649cm;" class="odt-zoomable" data-zoom-src="images/100000000000013100000059298FC360.png" /></td></tr></table>
+<p><span style="color: #000000">Si nota che i test sono stati superati con successo con l’implementazione [DaoImplCommon]. Non sarà necessario derivare questa classe, come invece era stato necessario fare con SGBD e [Firebird].</span></p>
+<h2 id="185-test-dellapplicazione-web">18.5. <span style="color: #4f81bd">Test dell’applicazione [web]</span></h2>
+<p><span style="color: #000000">Per testare l’applicazione web con SGBD e [Postgres], creiamo un progetto Eclipse [mvc-personnes-04B] in modo analogo a quello utilizzato per creare il progetto [mvc-personnes-03B] con il database Firebird (cfr. </span>paragrafo<a href="applicazione-web-mvc-in-unarchitettura-a-3-livelli---esempio-3---dbms-firebird.html#web-firebird"><u><span style="color: #0563c1"> 17.7</span></u></a><span style="color: #000000">). Tuttavia, non è necessario ricreare gli archivi [personnes-dao.jar] e [personnes-service.jar]. Infatti, non abbiamo modificato alcuna classe rispetto al progetto [mvc-personnes-03B]. Semplicemente, l’archivio [personnes-dao.jar] contiene la classe [DaoImplFirebird], che è diventata superflua.</span></p>
+<p><img src="images/10000000000000E4000001816C62BA8F.png" width="159" height="269" style="width:4.219cm;height:7.13cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E4000001816C62BA8F.png" /></p>
+<p><span style="color: #000000">Stiamo distribuendo il progetto web [mvc-personnes-04B] all’interno di Tomcat:</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000015B00000090D83F7489.png" width="244" height="100" style="display:inline-block; margin:4px;width:6.451cm;height:2.649cm;" class="odt-zoomable" data-zoom-src="images/100000000000015B00000090D83F7489.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000013100000059298FC360.png" width="214" height="62" style="display:inline-block; margin:4px;width:5.65cm;height:1.649cm;" class="odt-zoomable" data-zoom-src="images/100000000000013100000059298FC360.png" /></td></tr></table>
 
-<p><span style="color: #000000">Siamo pronti per i test</span><a id="tests-web-firebird1"></a><span style="color: #000000"> s. Il contenuto della tabella [PERSONNES] è ora il seguente:</span></p>
-<p><img src="images/1000000000000270000000AC77151CC1.png" width="437" height="120" style="width:11.561cm;height:3.187cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000270000000AC77151CC1.png" /></p>
-<p><span style="color: #000000">Tomcat è in esecuzione. Utilizzando un browser, inviamo una richiesta all&#x27;URL [http://localhost:8080/mvc-personnes-04B]:</span></p>
-<p><img src="images/100000000000029900000113969BFA4E.png" width="466" height="193" style="width:12.321cm;height:5.096cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000029900000113969BFA4E.png" /></p>
-<p><span style="color: #000000">Aggiungiamo    una nuova persona utilizzando il link [Aggiungi]:</span></p>
-<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000019A00000173505499AE.png" width="287" height="260" style="display:inline-block; margin:4px;width:7.59cm;height:6.869cm;" class="odt-zoomable" data-zoom-src="images/100000000000019A00000173505499AE.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top;"><img src="images/100000000000023800000120E76E3AC6.png" width="341" height="173" style="display:inline-block; margin:4px;width:9.021cm;height:4.574cm;" class="odt-zoomable" data-zoom-src="images/100000000000023800000120E76E3AC6.png" /></td></tr></table>
+<p><span style="color: #000000">Siamo pronti per i test di</span><span id="tests-web-firebird1" name="tests-web-firebird1" class="odt-bookmark-anchor"></span><span style="color: #000000"> . Il contenuto della tabella [PERSONNES] è quindi il seguente:</span></p>
+<p><img src="images/1000000000000270000000AC77151CC1.png" width="437" height="121" style="width:11.561cm;height:3.191cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000270000000AC77151CC1.png" /></p>
+<p><span style="color: #000000">Tomcat è in esecuzione. Con un browser, accediamo all’URL [http://localhost:8080/mvc-personnes-04B]:</span></p>
+<p><img src="images/100000000000029900000113969BFA4E.png" width="466" height="192" style="width:12.321cm;height:5.091cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000029900000113969BFA4E.png" /></p>
+<p><span style="color: #000000">Aggiungiamo    una nuova persona tramite il link [Ajout]:</span></p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000019A00000173505499AE.png" width="287" height="260" style="display:inline-block; margin:4px;width:7.59cm;height:6.87cm;" class="odt-zoomable" data-zoom-src="images/100000000000019A00000173505499AE.png" /></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><img src="images/100000000000023800000120E76E3AC6.png" width="341" height="173" style="display:inline-block; margin:4px;width:9.021cm;height:4.59cm;" class="odt-zoomable" data-zoom-src="images/100000000000023800000120E76E3AC6.png" /></td></tr></table>
 
-<p><span style="color: #000000">Verifichiamo l&#x27;aggiunta nel database:</span></p>
-<p><img src="images/1000000000000276000000BDEF216D69.png" width="443" height="133" style="width:11.719cm;height:3.515cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000276000000BDEF216D69.png" /></p>
-<p><span style="color: #000000">Il lettore è invitato a eseguire ulteriori test [aggiornamento, eliminazione].</span></p>
+<p><span style="color: #000000">Verifichiamo l’aggiunta nel database:</span></p>
+<p><img src="images/1000000000000276000000BDEF216D69.png" width="443" height="132" style="width:11.719cm;height:3.5cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000276000000BDEF216D69.png" /></p>
+<p><span style="color: #000000">Il lettore è invitato a effettuare ulteriori test con [modification, suppression].</span></p>
 
 
 
